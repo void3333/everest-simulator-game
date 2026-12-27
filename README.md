@@ -4,11 +4,41 @@
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.1.0/Everest-1.1.0-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.1.0/Everest-1.1.0-macOS.zip)**　·　[Versão 1.1.0 e novidades](https://github.com/void3333/everest-simulator-game/releases/tag/v1.1.0)
+**[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.0/Everest-1.2.0-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.0/Everest-1.2.0-macOS.zip)**　·　[Versão 1.2.0 e novidades](https://github.com/void3333/everest-simulator-game/releases/tag/v1.2.0)
 
 A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
 
-[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+[Novidades](#novidades-da-120)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+
+## Novidades da 1.2.0
+
+### Motocross
+
+![Piloto de laranja empinando a moto sobre o gelo, a 6.289 metros](fotos/r4/moto-neve.webp)
+
+No modo **Livre**, leve uma moto de cross até a neve. Ela tem marchas, embreagem, suspensão e pneus que mudam de comportamento em terra, pedra, neve e gelo. **Shift com W** empina, o freio dianteiro levanta a traseira, e os pneus deixam sulcos por onde você passa.
+
+| ![Moto apoiada na roda dianteira, com a traseira no ar](fotos/r4/moto-rl.webp) | ![Moto empinando na trilha da mata](fotos/r4/moto-mata.webp) |
+|:---|:---|
+| **Acampamento Base** · RL no cascalho | **Vale** · Empinando na mata |
+
+### Tour
+
+![Trilha entre pinheiros perto de Namche, vista em primeira pessoa](fotos/r4/tour-vale.webp)
+
+A rota inteira em **1 hora**, em primeira pessoa, sem tocar em nada. Comece em qualquer um dos 20 lugares da trilha e troque no meio, se quiser.
+
+### Uma conquista por quilômetro
+
+![Coleção de conquistas, com 39 das 66 liberadas](fotos/r4/conquistas.webp)
+
+São **66**, cada uma com nome, frase e som. Só contam os quilômetros vencidos a pé. As imagens ainda são provisórias.
+
+### O corpo na tela
+
+![Barras de água, comida, energia e oxigênio, com as teclas de cada ação](fotos/r4/barras.webp)
+
+Água, comida, energia e oxigênio agora aparecem na Expedição. Quando chega a hora de agir, a barra fica laranja e mostra a tecla.
 
 ## Diário de subida
 
@@ -132,8 +162,9 @@ No **Windows**, abra o arquivo `.exe` em um computador com suporte a Vulkan. No 
 | Acender a lanterna e usar oxigênio | F e 3 |
 | Fotografar e abrir o diário | P e J |
 | Voar, só no modo Livre | Espaço, Ctrl e H |
+| Beber, comer e descansar | 1, 2 e R |
 | Pausar e consultar comandos | Esc |
 
-As imagens foram capturadas no jogo em 1856 × 1044. A de abertura, a do voo (recortada) e a do rastro são da versão **1.1.0**, as demais são da **1.0.0 · revisão 2**. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
+As imagens foram capturadas no jogo em 1856 × 1044. As das novidades são da versão **1.2.0**, em 1280 × 720 ou 1920 × 1080. A de abertura, a do voo (recortada) e a do rastro são da versão **1.1.0**, as demais são da **1.0.0 · revisão 2**. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
 
 **Void Null Studios** · [Créditos e fontes dos dados](CREDITOS.txt) · Jogo em português do Brasil. Este repositório reúne a apresentação, as imagens e os downloads. O código-fonte permanece privado.
