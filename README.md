@@ -4,19 +4,19 @@
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.0/Everest-1.2.0-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.0/Everest-1.2.0-macOS.zip)**　·　[Versão 1.2.0 e novidades](https://github.com/void3333/everest-simulator-game/releases/tag/v1.2.0)
+**[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.1/Everest-1.2.1-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.1/Everest-1.2.1-macOS.zip)**　·　[Versão 1.2.1 e novidades](https://github.com/void3333/everest-simulator-game/releases/tag/v1.2.1)
 
 A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
 
-[Novidades](#novidades-da-120)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+[Novidades](#novidades-da-12)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
 
-## Novidades da 1.2.0
+## Novidades da 1.2
 
 ### Motocross
 
 ![Piloto de laranja empinando a moto sobre o gelo, a 6.289 metros](fotos/r4/moto-neve.webp)
 
-No modo **Livre**, leve uma moto de cross até a neve. Ela tem marchas, embreagem, suspensão e pneus que mudam de comportamento em terra, pedra, neve e gelo. **Shift com W** empina, o freio dianteiro levanta a traseira, e os pneus deixam sulcos por onde você passa.
+No modo **Livre**, leve uma moto de cross até a neve. Ela tem marchas, embreagem, suspensão e pneus que mudam de comportamento em terra, pedra, neve e gelo. **Shift com W** empina, o freio dianteiro levanta a traseira, e os pneus deixam sulcos por onde você passa. Na **1.2.1**, a direção ficou mais fácil: a moto responde na hora e acompanha a trilha quando você solta as teclas. Em **Ajustes**, escolha entre Fácil, Equilibrada e Realista.
 
 | ![Moto apoiada na roda dianteira, com a traseira no ar](fotos/r4/moto-rl.webp) | ![Moto empinando na trilha da mata](fotos/r4/moto-mata.webp) |
 |:---|:---|
