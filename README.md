@@ -8,7 +8,7 @@
 
 A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
 
-[Diário de subida](#diário-de-subida)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
 
 ## Diário de subida
 
@@ -39,6 +39,35 @@ Se você veio com Dawa, é aqui que decide se vão seguir juntos. Antes de sair,
 | ![Barracas na luz rosada da madrugada](fotos/r2/colo.webp) | ![Sol sobre o mar de nuvens visto do alto do Everest](fotos/r2/horizonte.webp) |
 |:---|:---|
 | **Campo 4** · A neve muda de cor | **Cume** · 8.848,86 m |
+
+## Nós da experiência
+
+![Nó oito na corda laranja de Passada, com a melhoria Marcha longa pronta para receber um ponto](fotos/r2/no-passada.webp)
+
+**Pressione K na trilha** ou clique no analógico esquerdo **L3** do controle. Cada uma das nove cordas representa uma habilidade. Na Expedição, o nó principal se aperta com a prática. Caminhar melhora a Passada. Subir e recuperar o ar desenvolve o Fôlego.
+
+A cada 12 níveis somados entre as habilidades, você ganha **1 ponto**. Use **↑ ↓** para escolher a corda, **← →** para selecionar um dos quatro nós menores e **Enter** para dar o nó. Comece pelo de cima. Se faltar prática ou outro nó, a tela mostra o requisito.
+
+Na corda de **Passada**, você pode subir ladeiras 8% mais rápido ou ganhar 8% de velocidade nas descidas. Com o tempo, pode conquistar os dois. Na ponta da corda, **Marcha longa** faz o cansaço do dia chegar 25% mais devagar.
+
+| ![Nó Prusik azul e melhorias de Fôlego](fotos/r2/no-folego.webp) | ![Borboleta alpina roxa e melhorias de Altitude](fotos/r2/no-altitude.webp) |
+|:---|:---|
+| **Fôlego** · Nó Prusik | **Altitude** · Borboleta alpina |
+
+<details>
+<summary><strong>Ver as outras seis cordas e suas melhorias</strong></summary>
+
+| ![Pescador duplo na corda de Água](fotos/r2/no-agua.webp) | ![Lais de guia na corda de Comida](fotos/r2/no-comida.webp) |
+|:---|:---|
+| **Água** · Pescador duplo | **Comida** · Lais de guia |
+| ![Nó de fita na corda de Frio](fotos/r2/no-frio.webp) | ![Volta do fiel na corda de Carga](fotos/r2/no-carga.webp) |
+| **Frio** · Nó de fita | **Carga** · Volta do fiel |
+| ![Nó dinâmico na corda de Gelo](fotos/r2/no-gelo.webp) | ![Nó direito na corda de Saúde](fotos/r2/no-saude.webp) |
+| **Gelo** · Nó dinâmico | **Saúde** · Nó direito |
+
+</details>
+
+*As capturas mostram um perfil de demonstração de nível 41 para você comparar os nós disponíveis e os já conquistados.*
 
 ## Relógio e GPS
 
@@ -85,6 +114,7 @@ No **Windows**, abra o arquivo `.exe` em um computador com suporte a Vulkan. No 
 |---|---|
 | Caminhar e olhar | WASD e mouse |
 | Ajustar o passo e ativar a marcha automática | Roda do mouse e T |
+| Nós da experiência | K ou L3 no controle |
 | Consultar relógio | Segure Tab |
 | Abrir GPS e trocar de página | N e X |
 | Carta de papel e mapa interativo | C e M |
@@ -93,6 +123,6 @@ No **Windows**, abra o arquivo `.exe` em um computador com suporte a Vulkan. No 
 | Fotografar e abrir o diário | P e J |
 | Pausar e consultar comandos | Esc |
 
-As 21 imagens foram capturadas no jogo, versão **1.0.0 · revisão 2**, em 1856 × 1044. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
+As 30 imagens foram capturadas no jogo, versão **1.0.0 · revisão 2**, em 1856 × 1044. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
 
 **Void Null Studios** · [Créditos e fontes dos dados](CREDITOS.txt) · Jogo em português do Brasil. Este repositório reúne a apresentação, as imagens e os downloads. O código-fonte permanece privado.
