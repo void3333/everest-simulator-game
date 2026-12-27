@@ -1,46 +1,76 @@
-![Everest Simulator — menu principal com o Himalaia ao amanhecer](fotos/menu.png)
-
 # Everest Simulator
+
+**De Lukla ao teto do mundo**　·　65,97 km de trilha　·　8.848,86 m de altitude
+
+![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r2/visao.webp)
 
 **[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.0.0/Everest-1.0.0-r2-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.0.0/Everest-1.0.0-r2-macOS.zip)**　·　[Versão 1.0.0 e instruções](https://github.com/void3333/everest-simulator-game/releases/tag/v1.0.0)
 
-*Uma expedição em primeira pessoa de Lukla ao cume do Everest. Quase 66 km de trilha. 8.848,86 m de altitude no topo.*
+A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
 
-No Campo 4, ainda está escuro quando você abre a barraca. A luz da lanterna alcança poucos metros. Você confere o oxigênio, olha a hora e tenta lembrar em que momento, lá embaixo no vale, caminhar ficou tão difícil.
-
-Se você já sonhou em subir o Everest, talvez tenha imaginado a vista do cume. **Aqui, a primeira fotografia pode ser a de uma rua em Lukla.**
+[Diário de subida](#diário-de-subida)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
 
 ## Diário de subida
 
-### Lukla · 2.860 m
+### Lukla e Tengboche　·　2.860 a 3.867 m
 
-| ![Casas e trilha na saída de Lukla](fotos/lukla.png) | ![Portão de Pasang Lhamu entre as árvores](fotos/portao.png) |
-|---|---|
-| As últimas casas da vila | O portão de Pasang Lhamu |
+| ![Sol entre as árvores no portão de Pasang Lhamu](fotos/r2/portao.webp) | ![Trilheiro em Tengboche, entre casas de pedra e bandeiras](fotos/r2/templo.webp) |
+|:---|:---|
+| **Lukla** · O portão de Pasang Lhamu | **Tengboche** · O vale se abre |
 
-Dê passagem às mulas. Ouça o rio antes de avistá-lo. Quando completar o primeiro quilômetro, vire-se e guarde uma foto do caminho que acabou de percorrer. Aperte **P** para fotografar e **J → Fotos** para abrir o álbum.
+Antes da neve vêm as ruas de pedra, as mulas e o som do rio. Fotografe o portão de Lukla com **P**. Lá em cima, volte a essa página em **J → Fotos** e veja o quanto a paisagem mudou.
 
-### Acampamento Base · O tempo da montanha
+### Acampamento Base　·　5.364 m
 
-![Primeira luz sobre as barracas e bandeiras do Acampamento Base](fotos/base.png)
+![Ao amanhecer, alpinistas se encontram entre as barracas do Acampamento Base](fotos/r2/base.webp)
 
-Mais acima, o ritmo muda. Na Expedição, você precisa acompanhar o cansaço, a aclimatação e o tempo. O mapa mostra o que já conquistou. Antes de seguir para o próximo acampamento, vale perguntar quanto ainda vai sobrar para a volta.
+Às 5h55, a primeira luz bate nas barracas. Você olha o relógio. Já está a 5.364 metros e ainda tem quatro acampamentos pela frente.
 
-### Colo Sul · A noite do ataque ao cume
+| ![Barracas acesas sob o céu estrelado no Acampamento Base](fotos/r2/noite.webp) | ![Corda e bandeiras marcando o caminho entre blocos de gelo no Khumbu](fotos/r2/gelo.webp) |
+|:---|:---|
+| **22h00** · A última luz nas barracas | **06h15** · A cascata de gelo |
 
-| ![Barraca iluminada no Campo 4 antes do amanhecer](fotos/campo-4.png) | ![Primeira luz na aresta final](fotos/aresta.png) |
-|---|---|
-| Campo 4, antes de clarear | A aresta final |
+### Colo Sul　·　7.950 m
 
-Se veio com Dawa, aqui você decide se vão seguir juntos. Adiante ficam o Balcony, o Cume Sul e a passagem do Hillary Step. Na aresta, experimente parar por alguns segundos. Olhe para o lado do vale e procure, entre as montanhas, o caminho da volta.
+![Uma barraca iluminada na neve azul do Campo 4](fotos/r2/campo.webp)
 
-![Horizonte do Himalaia visto do alto no jogo](fotos/cume.png)
+Se você veio com Dawa, é aqui que decide se vão seguir juntos. Antes de sair, confira o oxigênio, o tempo e o fôlego. Guarde forças para a descida.
 
-*8.848,86 m. Ainda falta descer.*
+| ![Barracas na luz rosada da madrugada](fotos/r2/colo.webp) | ![Sol sobre o mar de nuvens visto do alto do Everest](fotos/r2/horizonte.webp) |
+|:---|:---|
+| **Campo 4** · A neve muda de cor | **Cume** · 8.848,86 m |
 
-## Escolha sua expedição
+## Relógio e GPS
 
-![Menu de escolha do desfecho e da companhia](fotos/expedicao.png)
+![Relógio no pulso marcando 5.364 m, com as barracas do Acampamento Base ao fundo](fotos/r2/relogio.webp)
+
+Segure **Tab** para levantar o pulso. Compare a altitude no portão de Lukla com a leitura no Acampamento Base. Com **N**, pegue o GPS. Use **X** ou a roda do mouse para passar de uma página à seguinte.
+
+| ![Relógio erguido diante do portão](fotos/r2/pulso.webp) | ![GPS com a linha da trilha em Lukla](fotos/r2/gps-trilha.webp) |
+|:---|:---|
+| **Altímetro** · Saída de Lukla | **GPS · Mapa** · A trilha no visor |
+| ![Seta de rumo no GPS entre as barracas](fotos/r2/gps-rumo.webp) | ![Leitura de altitude no GPS a 7.950 metros](fotos/r2/gps-perfil.webp) |
+| **GPS · Rumo** · Acampamento Base | **GPS · Altitude** · Colo Sul |
+
+## Mapas
+
+![Carta topográfica aberta com as duas mãos diante das bandeiras do Acampamento Base](fotos/r2/mapa.webp)
+
+Abra a carta de papel com **C**. Siga a linha da trilha entre as curvas de nível. Quanto mais juntas as linhas, mais íngreme é a encosta. Para enxergar o percurso inteiro e comparar a subida entre acampamentos, abra o mapa interativo com **M**.
+
+| ![Mapa do vale com Namche Bazaar selecionada](fotos/r2/rota.webp) | ![Carta do Colo Sul com o perfil de elevação da rota](fotos/r2/atlas.webp) |
+|:---|:---|
+| **Namche Bazaar** · O desenho do vale | **Colo Sul** · O perfil da subida |
+
+| ![Página de posição do GPS à noite no Campo 4](fotos/r2/gps-noite.webp) | ![Lanterna iluminando o mapa de papel diante da barraca](fotos/r2/mapa-noite.webp) |
+|:---|:---|
+| **GPS · Posição** · Coordenadas no escuro | **Lanterna** · Use **F** para ler a carta à noite |
+
+## Como jogar
+
+| ![Menu inicial de Everest Simulator](fotos/r2/menu.webp) | ![Escolha da companhia e do desfecho da expedição](fotos/r2/expedicao.webp) |
+|:---|:---|
+| **Menu principal** · Começar expedição | **Sua expedição** · Com Dawa ou sozinho |
 
 - **Quero tentar o cume já na primeira subida.** Escolha **Expedição → Cume aberto**. O desgaste e o clima continuam valendo.
 - **Quero acompanhar a narrativa.** Escolha **História original**. O primeiro desfecho é definido pela história e libera o Novo Jogo+.
@@ -55,11 +85,14 @@ No **Windows**, abra o arquivo `.exe` em um computador com suporte a Vulkan. No 
 |---|---|
 | Caminhar e olhar | WASD e mouse |
 | Ajustar o passo e ativar a marcha automática | Roda do mouse e T |
-| Abrir mapa e usar binóculo | M e B |
+| Consultar relógio | Segure Tab |
+| Abrir GPS e trocar de página | N e X |
+| Carta de papel e mapa interativo | C e M |
+| Binóculo e câmera em terceira pessoa | B e V |
 | Acender a lanterna e usar oxigênio | F e 3 |
 | Fotografar e abrir o diário | P e J |
 | Pausar e consultar comandos | Esc |
 
-As imagens são capturas do jogo em desenvolvimento. A interface pode variar entre versões. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
+As 21 imagens foram capturadas no jogo, versão **1.0.0 · revisão 2**, em 1856 × 1044. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
 
 **Void Null Studios** · [Créditos e fontes dos dados](CREDITOS.txt) · Jogo em português do Brasil. Este repositório reúne a apresentação, as imagens e os downloads. O código-fonte permanece privado.
