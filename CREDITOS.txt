@@ -9,7 +9,7 @@ produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defenc
 Motor Godot 4.8 · https://godotengine.org/license/
 Modelos procedurais e materiais originais do projeto Everest. Uso local.
 
-Versão 1.0.0
+Versão 1.1.0
 Everest Simulator © 2026 Void Null Studios.
 Texturas e objetos CC0: Poly Haven, Blender Studio, Smithsonian Open Access.
 Sons CC0: BigSoundBank (Joseph Sardin, DenisChardonnet) e OpenGameArt.

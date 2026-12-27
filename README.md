@@ -2,9 +2,9 @@
 
 **De Lukla ao teto do mundo**　·　65,97 km de trilha　·　8.848,86 m de altitude
 
-![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r2/visao.webp)
+![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.0.0/Everest-1.0.0-r2-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.0.0/Everest-1.0.0-r2-macOS.zip)**　·　[Versão 1.0.0 e instruções](https://github.com/void3333/everest-simulator-game/releases/tag/v1.0.0)
+**[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.1.0/Everest-1.1.0-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.1.0/Everest-1.1.0-macOS.zip)**　·　[Versão 1.1.0 e novidades](https://github.com/void3333/everest-simulator-game/releases/tag/v1.1.0)
 
 A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
 
@@ -95,6 +95,16 @@ Abra a carta de papel com **C**. Siga a linha da trilha entre as curvas de níve
 |:---|:---|
 | **GPS · Posição** · Coordenadas no escuro | **Lanterna** · Use **F** para ler a carta à noite |
 
+## Voo livre
+
+![As montanhas acima do Acampamento Base, vistas em voo](fotos/r3/voo.webp)
+
+No modo **Livre**, saia da trilha por cima. Passe rente à encosta ou atravesse o vale inteiro. O cume continua reservado para quem chega andando.
+
+![Dois rastros de botas na neve do Campo 2](fotos/r3/rastro.webp)
+
+No chão, a neve guarda por onde você e Dawa passaram.
+
 ## Como jogar
 
 | ![Menu inicial de Everest Simulator](fotos/r2/menu.webp) | ![Escolha da companhia e do desfecho da expedição](fotos/r2/expedicao.webp) |
@@ -104,7 +114,7 @@ Abra a carta de papel com **C**. Siga a linha da trilha entre as curvas de níve
 - **Quero tentar o cume já na primeira subida.** Escolha **Expedição → Cume aberto**. O desgaste e o clima continuam valendo.
 - **Quero acompanhar a narrativa.** Escolha **História original**. O primeiro desfecho é definido pela história e libera o Novo Jogo+.
 - **Quero partir em silêncio.** Selecione **Sozinho** para começar direto na trilha, sem as chamadas de Dawa pelo rádio. As duas opções de companhia usam a mesma vaga de salvamento.
-- **Quero explorar e fotografar.** No modo **Livre**, você pode caminhar sem cansaço e acelerar o passo.
+- **Quero explorar, voar e fotografar.** No modo **Livre**, você caminha sem cansaço, acelera o passo e pode levantar voo. **Espaço** decola e sobe, **Ctrl** desce, a roda do mouse muda a velocidade e **H** pousa na trilha.
 
 ## Antes de partir
 
@@ -121,8 +131,9 @@ No **Windows**, abra o arquivo `.exe` em um computador com suporte a Vulkan. No 
 | Binóculo e câmera em terceira pessoa | B e V |
 | Acender a lanterna e usar oxigênio | F e 3 |
 | Fotografar e abrir o diário | P e J |
+| Voar, só no modo Livre | Espaço, Ctrl e H |
 | Pausar e consultar comandos | Esc |
 
-As 30 imagens foram capturadas no jogo, versão **1.0.0 · revisão 2**, em 1856 × 1044. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
+As imagens foram capturadas no jogo em 1856 × 1044. A de abertura, a do voo (recortada) e a do rastro são da versão **1.1.0**, as demais são da **1.0.0 · revisão 2**. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
 
 **Void Null Studios** · [Créditos e fontes dos dados](CREDITOS.txt) · Jogo em português do Brasil. Este repositório reúne a apresentação, as imagens e os downloads. O código-fonte permanece privado.
