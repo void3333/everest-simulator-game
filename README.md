@@ -4,7 +4,7 @@
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.1/Everest-1.2.1-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.1/Everest-1.2.1-macOS.zip)**　·　[Versão 1.2.1 e novidades](https://github.com/void3333/everest-simulator-game/releases/tag/v1.2.1)
+**[Baixar para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-Windows.exe)**　·　**[Baixar para MacBook](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)**　·　[Versão 1.2.2 e novidades](https://github.com/void3333/everest-simulator-game/releases/tag/v1.2.2)
 
 A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
 
@@ -26,7 +26,7 @@ No modo **Livre**, leve uma moto de cross até a neve. Ela tem marchas, embreage
 
 ![Trilha entre pinheiros perto de Namche, vista em primeira pessoa](fotos/r4/tour-vale.webp)
 
-A rota inteira em **1 hora**, em primeira pessoa, sem tocar em nada. Comece em qualquer um dos 20 lugares da trilha e troque no meio, se quiser.
+A rota inteira em **1 hora**, em primeira pessoa, sem tocar em nada. Comece em qualquer um dos 20 lugares da trilha e troque no meio, se quiser. Na **1.2.2**, **F** acende uma lanterna de longo alcance que segue o mouse, e a noite passa com calma entre o Base e a cascata de gelo.
 
 ### Uma conquista por quilômetro
 
