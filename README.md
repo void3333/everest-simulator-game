@@ -4,11 +4,33 @@
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Baixar a 1.2.7 para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.7/Everest-1.2.7-Windows.exe)**　·　[MacBook experimental, versão 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)　·　[Notas da versão 1.2.7](https://github.com/void3333/everest-simulator-game/releases/tag/v1.2.7)
+**[Baixar o instalador da 1.3.0 para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.3.0/Everest-1.3.0-Windows-Instalador.exe)**　·　[Versão portátil, sem instalar](https://github.com/void3333/everest-simulator-game/releases/download/v1.3.0/Everest-1.3.0-Windows.exe)　·　[MacBook experimental, versão 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)　·　[Notas da versão 1.3.0](https://github.com/void3333/everest-simulator-game/releases/tag/v1.3.0)
 
 A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
 
-[Novidades](#novidades-da-versão-127)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+[Novidades](#novidades-da-versão-130)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+
+## Novidades da versão 1.3.0
+
+**O chão responde ao seu passo.** A bota agora lê o terreno em que pisa. Terra batida, lama, capim, pedra solta, rocha, neve pisada, neve fofa, neve dura e gelo azul seguram, afundam e rolam cada um do seu jeito. O corpo tem peso: arrancar, frear e virar dependem do piso e da carga na mochila. O meio da trilha é sempre o caminho firme. Um passo para o lado e o terreno muda.
+
+![Alpinista com a bota afundada na lama da trilha, na mata do vale](fotos/v1.3.0/lama.webp)
+
+**A roda do mouse é a sua marcha.** Devagar, o pé não falha. Com pressa, a bota escorrega na lama e no gelo e tropeça na pedra solta. **Ctrl** pisa com cuidado. Errar custa o passo, nunca a partida: o pior que acontece é sentar um segundo e levantar. Passos limpos em seguida firmam a passada e rendem um pouco mais.
+
+| ![Alpinista fora da trilha, sobre a pedra solta da morena](fotos/v1.3.0/pedra.webp) | ![Alpinista afundado na neve fofa, ao lado da trilha pisada](fotos/v1.3.0/fofa.webp) |
+|:---|:---|
+| **Morena** · Pedra solta rola debaixo do pé | **Vale do Silêncio** · A neve fofa afunda, a trilha pisada rende |
+
+**A ladeira manda.** No gelo azul da Face do Lhotse, fora da linha das cordas, o corpo desce mesmo com grampos. Na Expedição, o cansaço, a altitude e a falta de ar deixam o pé mais incerto. A Dawa e os outros caminhantes pisam o mesmo chão que você. **F9** mostra o medidor do andar, com o piso, a aderência e o equilíbrio de cada passo.
+
+![Alpinista no gelo azul em ladeira, com o medidor do andar na tela](fotos/v1.3.0/gelo.webp)
+
+**Instalador para Windows.** Escolha a pasta, ganhe atalhos no menu Iniciar e na área de trabalho e desinstale pela lista de aplicativos do Windows. Seus saves ficam fora da pasta do jogo: atualizar não mexe neles, e ao desinstalar o programa pergunta se você quer guardá-los. Quem preferir continua com a versão portátil, um arquivo só.
+
+Também nesta versão: o som do cume corre limpo, o jogo guarda a qualidade de imagem que a sua máquina sustenta e já começa nela, e a abertura da Expedição ganhou as conversas dos dois.
+
+![Janela Novidades da versão 1.3.0](fotos/v1.3.0/novidades.webp)
 
 ## Novidades da versão 1.2.7
 
@@ -168,12 +190,13 @@ No chão, a neve guarda por onde você e Dawa passaram.
 
 ## Antes de partir
 
-No **Windows**, abra o arquivo `.exe` em um computador com suporte a Vulkan. No **MacBook**, descompacte o ZIP e abra o aplicativo. A versão para Intel e Apple Silicon é experimental, ainda sem teste em Mac e sem notarização da Apple. O macOS pode bloquear a abertura.
+No **Windows**, rode o instalador ou abra a versão portátil, em um computador com suporte a Vulkan. O instalador ainda não tem assinatura digital: se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. No **MacBook**, descompacte o ZIP e abra o aplicativo. A versão para Intel e Apple Silicon é experimental, ainda sem teste em Mac e sem notarização da Apple. O macOS pode bloquear a abertura.
 
 | Ação | Tecla |
 |---|---|
 | Caminhar e olhar | WASD e mouse |
 | Ajustar o passo e ativar a marcha automática | Roda do mouse e T |
+| Pisar com cuidado e ver o medidor do andar | Ctrl e F9 |
 | Nós da experiência | K ou L3 no controle |
 | Consultar relógio | Segure Tab |
 | Abrir GPS e trocar de página | N e X |
@@ -185,6 +208,6 @@ No **Windows**, abra o arquivo `.exe` em um computador com suporte a Vulkan. No 
 | Beber, comer e descansar | 1, 2 e R |
 | Pausar e consultar comandos | Esc |
 
-As imagens foram capturadas no jogo em 1856 × 1044. As das novidades são da versão **1.2.0**, em 1280 × 720 ou 1920 × 1080. A de abertura, a do voo (recortada) e a do rastro são da versão **1.1.0**, as demais são da **1.0.0 · revisão 2**. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
+As imagens foram capturadas no jogo em 1856 × 1044. As do andar são da versão **1.3.0**, em 1920 × 1080. As das novidades da 1.2 são da versão **1.2.0**, em 1280 × 720 ou 1920 × 1080. A de abertura, a do voo (recortada) e a do rastro são da versão **1.1.0**, as demais são da **1.0.0 · revisão 2**. Clique em qualquer imagem para ampliar. A rota é uma reconstrução artística e não serve para navegação ou treinamento de montanhismo.
 
 **Void Null Studios** · [Créditos e fontes dos dados](CREDITOS.txt) · Jogo em português do Brasil. Este repositório reúne a apresentação, as imagens e os downloads. O código-fonte permanece privado.
