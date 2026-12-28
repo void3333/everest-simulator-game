@@ -4,27 +4,27 @@
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Baixar a 1.2.6 para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.6/Everest-1.2.6-Windows.exe)**　·　[MacBook experimental, versão 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)　·　[Notas da versão 1.2.6](https://github.com/void3333/everest-simulator-game/releases/tag/v1.2.6)
+**[Baixar a 1.2.7 para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.7/Everest-1.2.7-Windows.exe)**　·　[MacBook experimental, versão 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)　·　[Notas da versão 1.2.7](https://github.com/void3333/everest-simulator-game/releases/tag/v1.2.7)
 
 A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
 
-[Novidades](#novidades-da-versão-126)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+[Novidades](#novidades-da-versão-127)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
 
-## Novidades da versão 1.2.6
+## Novidades da versão 1.2.7
 
 **Monte sua expedição.** O assistente pergunta o que você quer viver, se prefere companhia e quanto quer que o corpo pese nas decisões. Revise a recomendação antes de começar. Acampamentos mais altos entram na lista da Expedição quando você chega lá a pé. No Livre, você pode visitá-los direto.
 
 ![Tela de revisão do assistente da Expedição](fotos/v1.2.6/assistente.webp)
 
-**Atravesse o Khumbu ou volte ao Base.** Use a frontal para localizar as balizas, ouça o vento antes de pisar na escada e decida quando seguir. Se voltar após uma rajada, o diário guarda o recuo. No abrigo do Base, o vento abafa e **E** consulta o boletim.
+**Atravesse o Khumbu ou volte ao Base.** Use a frontal para localizar as balizas, ouça o vento antes de pisar na escada e decida quando seguir. Se voltar após uma rajada, o diário guarda o recuo. O abrigo fica à direita da trilha, 38 m acima do marco do Base. Lá dentro, o vento abafa e **E** consulta o boletim.
 
-| ![A fenda e as cordas do Khumbu em primeira pessoa](fotos/v1.2.6/escada.webp) | ![Entrada iluminada do abrigo da equipe no Base](fotos/v1.2.6/abrigo.webp) |
+| ![A fenda e as cordas do Khumbu em primeira pessoa](fotos/v1.2.6/escada.webp) | ![Entrada iluminada do abrigo junto ao marco do Base](fotos/v1.2.7/abrigo.webp) |
 |:---|:---|
 | Cascata do Khumbu | Abrigo do Acampamento Base |
 
 **Reveja as novidades quando quiser.** A janela aparece no primeiro acesso à versão e fica disponível no menu principal. A atualização também reúne 132 conquistas, a reserva de oxigênio no HUD e novas decisões no vale e na Face do Lhotse.
 
-| ![A Dawa se aproxima da escada na madrugada](fotos/v1.2.6/margem.webp) | ![Comentário da Dawa no abrigo após o recuo](fotos/v1.2.6/dentro.webp) |
+| ![A Dawa se aproxima da escada na madrugada](fotos/v1.2.6/margem.webp) | ![Comentário da Dawa no abrigo após o recuo](fotos/v1.2.7/dentro.webp) |
 |:---|:---|
 | Aproximação à escada | Retorno ao Base |
 
