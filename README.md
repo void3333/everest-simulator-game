@@ -1,14 +1,82 @@
 # Everest Simulator
 
-**De Lukla ao teto do mundo**　·　65,97 km de trilha　·　8.848,86 m de altitude
+**De Gorak Shep ao teto do mundo**　·　16,4 km de rota real　·　8.848,86 m de altitude
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Baixar o instalador da 1.3.0 para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.3.0/Everest-1.3.0-Windows-Instalador.exe)**　·　[Versão portátil, sem instalar](https://github.com/void3333/everest-simulator-game/releases/download/v1.3.0/Everest-1.3.0-Windows.exe)　·　[MacBook experimental, versão 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)　·　[Notas da versão 1.3.0](https://github.com/void3333/everest-simulator-game/releases/tag/v1.3.0)
+**[Site do jogo, com mapa e roteiro](https://void3333.github.io/everest-simulator-game/)**　·　**[Baixar o instalador da 1.4.1 para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.4.1/Everest-1.4.1-Windows-Instalador.exe)**　·　[Versão portátil, sem instalar](https://github.com/void3333/everest-simulator-game/releases/download/v1.4.1/Everest-1.4.1-Windows.exe)　·　[MacBook experimental, versão 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)
 
-A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou quase 66 quilômetros atrás, entre as árvores de Lukla.
+A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou dezesseis quilômetros atrás, entre as pousadas de pedra de Gorak Shep, a última aldeia da trilha.
 
-[Novidades](#novidades-da-versão-130)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+[Novidades](#novidades-da-versão-141)　·　[Roteiro](#roteiro-seis-nós-até-a-steam)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+
+## Novidades da versão 1.4.1
+
+Primeira versão publicada desde a 1.3.0. Ela traz tudo o que entrou nesse meio tempo.
+
+**A expedição começa em Gorak Shep.** A última aldeia da trilha, a 5.160 m. São 16,4 km e 3.689 m de subida até o cume: morena, Acampamento Base, Cascata do Khumbu, Western Cwm, Face do Lhotse, Colo Sul e a aresta final. O vale de Lukla a Lobuche saiu do jogo, e as fotos dele mais abaixo são de versões anteriores. Quem tinha uma expedição guardada no vale abre em Gorak Shep, aclimatado e com a mochila daquela altura.
+
+![Barracas acesas à noite no Acampamento Base, com a barraca amarela de quem joga em primeiro plano](fotos/v1.4.1/barraca-noite.webp)
+
+**A barraca é sua.** Parado num lugar plano, **7** arma a barraca amarela ao seu lado, fora do meio da trilha. Ela fica onde foi armada, assenta no terreno, acende de noite e se vê de longe como um ponto de luz quente. **E** entra: você fica sentado no saco de dormir, de frente para a porta, vira a cabeça com o mouse e o vento não chega. Dentro há saco de dormir de pluma, isolante, caneca, garrafa térmica e lamparina.
+
+| ![Interior da barraca, com as botas, o saco de dormir e a porta aberta para a neve](fotos/v1.4.1/dentro.webp) | ![Noite dentro da barraca, com a lamparina acesa, a garrafa e o fogareiro](fotos/v1.4.1/fogareiro.webp) |
+|:---|:---|
+| **Dentro** · A porta abre e fecha, e o vento fica lá fora | **Fogareiro** · Derreter neve, chá, café e comida |
+
+**O fogareiro.** Dentro da barraca, **8** derrete neve e enche a garrafa, **9** faz chá e **0** faz café. Cada coisa gasta gás e minutos, e devolve água, calor e fôlego. O fogareiro e seis cargas de gás saem com você de Gorak Shep, e os acampamentos repõem.
+
+**Abrigo cavado na neve.** Onde a neve é fofa e funda, fora do leito da trilha, **8** cava um abrigo em duas horas de pá. Custa energia e cansaço, a hora passa, e a noite fica possível onde a barraca não cabe.
+
+![Alpinista cavando o abrigo na neve, com a pá ao lado](fotos/v1.4.1/abrigo.webp)
+
+**Guia do Montanhista.** Uma aba nova no menu e na pausa: oito capítulos (Como jogar, Corpo, Equipamento, Abrigo, Terreno, Tempo, Experiência e Lugares) e mais de oitenta páginas, com foto, teclas e a história de cada lugar da rota. Todos os comandos numa página só.
+
+![Guia do Montanhista aberto na página Controles](fotos/v1.4.1/guia.webp)
+
+**Avançar no tempo.** A marcha que acelerava tudo saiu. O passo ficou um pouco mais ligeiro, com as pernas no ritmo do chão, e depois de andar os primeiros 500 m de um trecho a tecla **5** leva ao fim dele. O relógio anda as horas da caminhada, e a fome, a sede, o frio e o cansaço cobram por elas. Trecho pulado não rende marco de 500 m. Do Balcony ao cume, só a pé.
+
+![Alpinista na morena, com o aviso de que dali dá para avançar no tempo até o Acampamento Base](fotos/v1.4.1/avancar.webp)
+
+**Lanterna e noite.** A lanterna de cabeça ganhou um facho de verdade, com centro, coroa e derrame largo. O olho fecha quando você ilumina a neve aos pés e abre de novo ao olhar longe, sem estourar em branco. As luzes de quem anda entre as barracas do Base agora andam no passo de gente.
+
+| ![Facho da lanterna sobre a neve do Western Cwm, à noite](fotos/v1.4.1/lanterna.webp) | ![Carta topográfica da expedição, de Gorak Shep ao cume](fotos/v1.4.1/mapa.webp) |
+|:---|:---|
+| **Noite** · O facho alcança longe e não queima a neve | **Mapa** · A carta mostra só o que existe, com o corte dos 16 km |
+
+**A chegada ao Base.** O nome do jogo e a música alta entram na primeira chegada a pé ao Acampamento Base: a câmera sobe, aperta no cume, a noite passa e você acorda dentro da barraca. A abertura virou uma cena dentro do jogo: a câmera liga na sua mão e você a encaixa no capacete.
+
+![O nome do jogo sobre as montanhas, na chegada ao Acampamento Base](fotos/v1.4.1/chegada.webp)
+
+Também nesta versão:
+
+- Letra nova, com os cantos cortados da logo nos títulos e números de manual técnico.
+- A versão e o nó do roteiro aparecem no canto da tela.
+- Depois da chuva o chão escurece, brilha e escorrega mais (aparece pouco na parte alta: abaixo de zero o chão não molha).
+- Os marcos de 500 m contam a partir de Gorak Shep: são 33 até o cume.
+- O jogo já abre na qualidade de imagem que a sua placa sustenta.
+- Novidades e Créditos cabem na tela, com rolagem. As dicas da tela não mostram mais botões de controle para quem joga no teclado. A música sai enquanto a tela de carga aparece.
+- O pacote ficou menor.
+
+| ![A barraca amarela e um alpinista no Western Cwm, de dia](fotos/v1.4.1/cwm.webp) | ![Cordada passando pela barraca no caminho do Campo 4](fotos/v1.4.1/colo.webp) |
+|:---|:---|
+| **Western Cwm** · A barraca onde você a deixou | **Rumo ao Colo Sul** · A cordada passa por ela |
+
+## Roteiro: seis nós até a Steam
+
+Como nos Nós da experiência, cada etapa do jogo é um nó na corda. A ordem é o plano de hoje e pode mudar.
+
+| Nó | Etapa | Quando |
+|:---|:---|:---|
+| **Nó Oito** · estamos aqui | Viver na montanha: barraca, fogareiro, abrigo, Guia, avançar no tempo, noite | Dezembro de 2026 |
+| **Volta do Fiel** | A montanha de perto e de longe: sem engasgos, chão ao longe, luz, céu, materiais, câmera de capacete | 2027 |
+| **Prusik** | Escalar: escadas da Cascata, piolets, cordas e ancoragens que ficam, variantes de rota, Kala Patthar | 2027 |
+| **Borboleta Alpina** | A expedição inteira: aclimatação em rodízios, janela de cume, sobrevivência refeita, gente na montanha, som, interface | 2027 a 2028 |
+| **Pescador Duplo** | Juntos: multijogador cooperativo para 2 a 4 pessoas e demo | 2028 |
+| **Lais de Guia** | Lançamento na Steam | 2028 |
+
+O [site do jogo](https://void3333.github.io/everest-simulator-game/) tem o mapa da rota para explorar, com a história de cada lugar.
+
 
 ## Novidades da versão 1.3.0
 
@@ -53,6 +121,8 @@ Também nesta versão: o som do cume corre limpo, o jogo guarda a qualidade de i
 ![Janela Novidades do menu principal](fotos/v1.2.6/novidades.webp)
 
 ## Novidades da 1.2
+
+Motocross, Tour e as fotos do vale abaixo são de versões anteriores à 1.4.0, quando o jogo ia de Lukla ao cume.
 
 ### Motocross
 

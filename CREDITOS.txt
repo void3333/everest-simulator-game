@@ -9,7 +9,7 @@ produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defenc
 Motor Godot 4.8 · https://godotengine.org/license/
 Modelos procedurais e materiais originais do projeto Everest. Uso local.
 
-Versão 1.2.2
+Versão 1.4.1
 Everest Simulator © 2026 Void Null Studios.
 Texturas e objetos CC0: Poly Haven, Blender Studio, Smithsonian Open Access.
 Sons CC0: BigSoundBank (Joseph Sardin, DenisChardonnet) e OpenGameArt.
@@ -17,3 +17,4 @@ Rock do filme: annandistance (CC0). Músicas: lista na tela de Créditos.
 Vozes e tema da abertura gerados no ElevenLabs. Objetos gerados no Meshy.
 Moto: Honda CRF 450, de Jacobdesigns, adaptada pelo OpenMCM2. Capacete: Sharpsterman. Botas: johnnokomis. CC BY 4.0, modificados.
 Símbolo do Godot: Andrea Calabró, CC BY 4.0.
+Letras: Chakra Petch, IBM Plex Sans, Barlow, Spectral e Kalam, sob a SIL Open Font License 1.1.
