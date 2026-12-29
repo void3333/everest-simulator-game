@@ -4,11 +4,31 @@
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Site do jogo, com mapa e roteiro](https://void3333.github.io/everest-simulator-game/)**　·　**[Baixar o instalador da 1.4.1 para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.4.1/Everest-1.4.1-Windows-Instalador.exe)**　·　[Versão portátil, sem instalar](https://github.com/void3333/everest-simulator-game/releases/download/v1.4.1/Everest-1.4.1-Windows.exe)　·　[MacBook experimental, versão 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)
+**[Site do jogo, com mapa e roteiro](https://void3333.github.io/everest-simulator-game/)**　·　**[Baixar o instalador da 1.4.2 para Windows 64 bits](https://github.com/void3333/everest-simulator-game/releases/download/v1.4.2/Everest-1.4.2-Windows-Instalador.exe)**　·　[Versão portátil, sem instalar](https://github.com/void3333/everest-simulator-game/releases/download/v1.4.2/Everest-1.4.2-Windows.exe)　·　[MacBook experimental, versão 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)
 
 A neve sopra de lado. A cordilheira desapareceu sob as nuvens e agora só dá para ver a crista à frente. A esta altura, você já conhece o peso de cada passo. A subida começou dezesseis quilômetros atrás, entre as pousadas de pedra de Gorak Shep, a última aldeia da trilha.
 
-[Novidades](#novidades-da-versão-141)　·　[Roteiro](#roteiro-seis-nós-até-a-steam)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+[Novidades](#novidades-da-versão-142)　·　[Roteiro](#roteiro-seis-nós-até-a-steam)　·　[Diário de subida](#diário-de-subida)　·　[Nós da experiência](#nós-da-experiência)　·　[Relógio e GPS](#relógio-e-gps)　·　[Mapas](#mapas)　·　[Como jogar](#como-jogar)
+
+## Novidades da versão 1.4.2
+
+**Entrar na barraca não derruba mais ninguém.** Quem saía da trilha e armava a barraca numa encosta podia cair sem parar para baixo do mundo. Corrigido, e com uma rede: se o corpo passar para baixo do chão, volta na hora para cima dele.
+
+**A montanha lembra de você.** O chão fica batido onde você passa, agora 33% mais depressa, e a neve nova cobre a trilha que ninguém usa. **9** finca uma bandeirinha com o seu nome, a data, a hora e a altitude. **0** ergue um marco de pedras, que cresce. Tudo continua lá na próxima sessão.
+
+![Bandeirinha vermelha e marco de pedras ao lado da trilha, na morena](fotos/v1.4.2/marcas.webp)
+
+**Sem parede invisível.** A pé você vai aonde quiser, e o save retoma onde você parou. A única parede é a borda do mapa.
+
+**Duas dificuldades.** Montanhista é quase realista, com o passo mais ligeiro. Realista corre em tempo de verdade.
+
+| ![Relâmpago ao longe sobre a morena](fotos/v1.4.2/raio.webp) | ![Poeira e nuvens numa rajada de vento](fotos/v1.4.2/rajada.webp) |
+|:---|:---|
+| **Aguaceiro gelado** · Chuva, granizo miúdo, neve e um raio raro | **Ar e chão vivos** · Poeira, rajadas e pedrinhas que saltam do passo |
+| ![Cartão de comandos e barra de itens](fotos/v1.4.2/comandos.webp) | ![Coleção de conquistas ilustradas](fotos/v1.4.2/conquistas.webp) |
+| **Visor** · Barra de itens que some sozinha e comandos em F1 | **Conquistas** · 33 marcos ilustrados, de 500 em 500 m |
+
+Também nesta versão: pedras, barracas e neve soprada que se veem de muito mais longe, tela de carga sem engasgo, dia de 33 minutos, mapa com curvas de nível firmes e campo de busca no Guia do Montanhista.
 
 ## Novidades da versão 1.4.1
 
