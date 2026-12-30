@@ -8,185 +8,20 @@
 <meta name="description" content="Simulador de caminhada e escalada do Everest pela rota sul, em primeira pessoa. 16,4 km de relevo real, de Gorak Shep ao cume. Grátis para Windows.">
 <meta property="og:title" content="Everest Simulator">
 <meta property="og:description" content="De Gorak Shep ao teto do mundo. 16,4 km de relevo real, em primeira pessoa.">
-<meta property="og:image" content="fotos/r3/visao.webp">
-<style>
-@font-face{font-family:"Chakra";src:url(site/fontes/ChakraPetch-SemiBold.ttf);font-weight:600;font-display:swap}
-@font-face{font-family:"Chakra";src:url(site/fontes/ChakraPetch-Bold.ttf);font-weight:700;font-display:swap}
-@font-face{font-family:"Plex";src:url(site/fontes/IBMPlexSans.ttf);font-weight:100 700;font-display:swap}
-:root{--fundo:#070b10;--chapa:#0d141b;--linha:#22303b;--gelo:#f1f5f6;--nevoa:#a9b7c0;--brasa:#ff773f;--larg:1180px}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--fundo);color:var(--gelo);font:400 17px/1.6 "Plex",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3,.tec{font-family:"Chakra","Plex",sans-serif;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
-h2{font-size:clamp(26px,3.4vw,42px);line-height:1.1}
-h3{font-size:19px;letter-spacing:.06em}
-p{color:var(--nevoa)}
-.miolo{width:min(var(--larg),92vw);margin:0 auto}
-section{padding:96px 0;position:relative}
-.olho{font:600 13px/1 "Chakra";letter-spacing:.28em;color:var(--brasa);text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:12px}
-.olho::before{content:"";width:34px;height:2px;background:var(--brasa)}
-.lead{font-size:19px;max-width:62ch;margin-top:16px}
-/* chanfro: o mesmo corte de canto da logo */
-.corte{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
-.botao{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;font:700 16px/1 "Chakra";letter-spacing:.1em;text-transform:uppercase;text-decoration:none;background:var(--brasa);color:#160903;transition:transform .2s,filter .2s,background .2s}
-.botao:hover{transform:translateY(-2px);filter:brightness(1.12)}
-.botao.fino{background:rgba(255,255,255,.06);color:var(--gelo);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
-.botao.fino:hover{background:rgba(255,255,255,.14)}
-.botao small{font:500 12px/1 "Plex";letter-spacing:.04em;text-transform:none;opacity:.75;display:block;margin-top:5px}
-/* barra */
-.barra{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 4vw;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
-.barra.rolou{background:rgba(7,11,16,.82);backdrop-filter:blur(10px);border-color:var(--linha)}
-.barra .nome{font:700 15px/1 "Chakra";letter-spacing:.22em;text-decoration:none}
-.barra .nome b{color:var(--brasa)}
-.barra nav{display:flex;gap:26px;align-items:center}
-.barra nav a{font:600 13px/1 "Chakra";letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--nevoa);transition:color .2s}
-.barra nav a:hover{color:var(--gelo)}
-.barra nav a.baixa{color:#160903;background:var(--brasa);padding:10px 16px}
-@media(max-width:860px){.barra nav a:not(.baixa){display:none}}
-/* topo */
-.topo{min-height:100svh;display:grid;place-items:center;text-align:center;padding:120px 0 90px;overflow:hidden;isolation:isolate}
-.topo .fundo{position:absolute;inset:-6% 0;z-index:-3;background:url(fotos/r3/visao.webp) center 30%/cover;transform:translateY(calc(var(--rola,0)*.28px)) scale(1.06);animation:respira 26s ease-in-out infinite alternate}
-@keyframes respira{to{transform:translateY(calc(var(--rola,0)*.28px)) scale(1.13)}}
-.topo::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(120% 80% at 50% 38%,rgba(7,11,16,.25) 0,rgba(7,11,16,.78) 62%,var(--fundo) 100%),linear-gradient(180deg,rgba(7,11,16,.75),transparent 28%,transparent 60%,var(--fundo))}
-.topo canvas{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
-.marca{width:min(920px,88vw);margin:0 auto;overflow:visible;filter:drop-shadow(0 18px 60px rgba(0,0,0,.65))}
-.marca .letra{opacity:0;transform:translateY(46px) scaleY(1.25);transform-origin:50% 100%;transform-box:fill-box;animation:sobe .9s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(var(--i)*.085s + .25s)}
-@keyframes sobe{to{opacity:1;transform:none}}
-.marca .pico{opacity:0;transform-origin:50% 0;transform-box:fill-box;animation:crava .7s cubic-bezier(.2,1.6,.4,1) 1.05s forwards,pulsa 3.6s ease-in-out 2s infinite}
-@keyframes crava{from{opacity:0;transform:translateY(-70px) scale(1.7)}to{opacity:1;transform:none}}
-@keyframes pulsa{50%{filter:drop-shadow(0 0 14px #ff773f) drop-shadow(0 0 34px rgba(255,119,63,.7))}}
-.marca .risco{stroke-dasharray:var(--c);stroke-dashoffset:var(--c);animation:risca 1.5s ease-out 1.25s forwards}
-@keyframes risca{to{stroke-dashoffset:0}}
-.marca .regua{transform:scaleX(0);transform-box:fill-box;animation:abre .9s ease-out 1.5s forwards}
-.marca .regua.e{transform-origin:100% 50%}.marca .regua.d{transform-origin:0 50%}
-@keyframes abre{to{transform:none}}
-.marca .brilho{mix-blend-mode:overlay;animation:varre 5.5s ease-in-out 2.4s infinite}
-@keyframes varre{0%{transform:translateX(-140px)}45%,100%{transform:translateX(860px)}}
-.lema{font:600 clamp(14px,1.6vw,19px)/1.3 "Chakra";letter-spacing:.34em;text-transform:uppercase;margin-top:34px;opacity:0;animation:sobe 1s ease-out 1.9s forwards}
-.lema b{color:var(--brasa)}
-.medidas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;margin:26px auto 0;opacity:0;animation:sobe 1s ease-out 2.15s forwards}
-.medidas div{font:600 13px/1.2 "Chakra";letter-spacing:.16em;color:var(--nevoa);text-transform:uppercase}
-.medidas b{display:block;font-size:26px;letter-spacing:.04em;color:var(--gelo);font-variant-numeric:tabular-nums}
-.acoes{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:38px;opacity:0;animation:sobe 1s ease-out 2.4s forwards}
-.desce{position:absolute;bottom:26px;left:50%;width:1px;height:46px;background:linear-gradient(var(--gelo),transparent);animation:cai 2.2s ease-in-out infinite}
-@keyframes cai{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-/* pilares */
-.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:44px}
-.tres article{background:var(--chapa);padding:30px 28px;border-top:2px solid var(--brasa)}
-.tres .n{font:700 13px "Chakra";letter-spacing:.2em;color:var(--brasa)}
-.tres h3{margin:10px 0 10px}
-/* novidades */
-.grade{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:44px}
-.cartao{grid-column:span 4;background:var(--chapa);display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.16,1,.3,1)}
-.cartao.largo{grid-column:span 8}
-.cartao:hover{transform:translateY(-6px)}
-.cartao figure{aspect-ratio:16/9;overflow:hidden;background:#000}
-.cartao.largo figure{aspect-ratio:auto;flex:1;min-height:300px}
-.cartao img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
-.cartao:hover img{transform:scale(1.06)}
-.cartao div{padding:22px 24px 26px}
-.cartao h3{margin-bottom:8px}
-.cartao p{font-size:15.5px}
-.tecla{display:inline-block;min-width:26px;padding:2px 7px;margin:0 2px;border:1px solid rgba(255,255,255,.4);border-radius:4px;font:600 13px/1.5 "Chakra";text-align:center;color:var(--gelo)}
-@media(max-width:900px){.cartao,.cartao.largo{grid-column:span 12}}
-/* rota */
-#rota{background:linear-gradient(var(--fundo),#0a1118 30%,#0a1118 70%,var(--fundo))}
-.mapa{position:relative;margin-top:40px;height:min(72vh,680px);background:#05080b;overflow:hidden;cursor:grab;touch-action:none;box-shadow:inset 0 0 0 1px var(--linha);user-select:none}
-.mapa.pega{cursor:grabbing}
-.mapa .folha{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
-.mapa .folha img{max-width:none;pointer-events:none}
-.mapa .folha svg{position:absolute;inset:0;overflow:visible}
-.mapa .trilha{fill:none;stroke:var(--brasa);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 6px rgba(255,119,63,.8))}
-.mapa .trilha.sombra{stroke:#000;stroke-width:7;opacity:.55;filter:none}
-.pino{cursor:pointer}
-.pino circle{fill:var(--fundo);stroke:var(--gelo);stroke-width:2;vector-effect:non-scaling-stroke;transition:fill .2s}
-.pino:hover circle,.pino.vivo circle{fill:var(--brasa);stroke:#fff}
-.pino text{font:600 12px "Chakra";letter-spacing:.08em;fill:var(--gelo);paint-order:stroke;stroke:#05080b;stroke-width:4px;text-transform:uppercase;pointer-events:none}
-.mapa .zoom{position:absolute;right:14px;top:14px;display:grid;gap:6px;z-index:3}
-.mapa .zoom button{width:40px;height:40px;border:1px solid var(--linha);background:rgba(7,11,16,.85);color:var(--gelo);font:700 20px "Chakra";cursor:pointer}
-.mapa .zoom button:hover{border-color:var(--brasa);color:var(--brasa)}
-.mapa .dica{position:absolute;left:14px;bottom:12px;font:600 11px "Chakra";letter-spacing:.16em;text-transform:uppercase;color:var(--nevoa);z-index:3;background:rgba(7,11,16,.7);padding:6px 10px}
-.ficha{position:absolute;left:14px;top:14px;z-index:4;width:min(400px,calc(100% - 82px));max-height:calc(100% - 60px);overflow:auto;background:rgba(7,11,16,.93);border-left:3px solid var(--brasa);padding:20px 22px;cursor:auto;backdrop-filter:blur(6px)}
-.ficha h3{font-size:20px}
-.ficha .cota{font:600 13px "Chakra";letter-spacing:.14em;color:var(--brasa);margin:6px 0 12px;text-transform:uppercase}
-.ficha p{font-size:15px;margin-top:9px}
-.ficha .passa{display:flex;gap:8px;margin-top:16px}
-.ficha .passa button{flex:1;padding:9px;border:1px solid var(--linha);background:none;color:var(--gelo);font:600 12px "Chakra";letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-.ficha .passa button:hover{border-color:var(--brasa);color:var(--brasa)}
-.perfil{margin-top:22px;background:var(--chapa);padding:20px 22px 12px}
-.perfil svg{width:100%;height:auto;overflow:visible}
-.perfil .area{fill:url(#sobe)}
-.perfil .fio{fill:none;stroke:var(--brasa);stroke-width:2;vector-effect:non-scaling-stroke}
-.perfil text{font:600 10px "Chakra";letter-spacing:.08em;fill:var(--nevoa)}
-.perfil .p{fill:var(--gelo);cursor:pointer}
-.perfil .p:hover,.perfil .p.vivo{fill:var(--brasa)}
-/* roteiro: uma corda com um nó por etapa, como os Nós da experiência do jogo */
-.corda{position:relative;margin-top:54px;padding-left:96px}
-.corda::before{content:"";position:absolute;left:33px;top:0;bottom:0;width:10px;border-radius:5px;background:repeating-linear-gradient(-38deg,#8d99a1 0 5px,#5c6870 5px 10px);box-shadow:inset -2px 0 3px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.4)}
-.corda::after{content:"";position:absolute;left:33px;top:0;width:10px;height:var(--feito,120px);border-radius:5px;background:repeating-linear-gradient(-38deg,#ff8a55 0 5px,#c9501f 5px 10px);box-shadow:inset -2px 0 3px rgba(0,0,0,.4),0 0 18px rgba(255,119,63,.55)}
-.fase{position:relative;padding:0 0 54px}
-.fase:last-child{padding-bottom:6px}
-.fase .no{position:absolute;left:-96px;top:-10px;width:76px;height:76px;color:#aab5bc;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6));z-index:1}
-.fase.feito .no,.fase.agora .no{color:var(--brasa)}
-.fase.agora .no{filter:drop-shadow(0 0 14px rgba(255,119,63,.9));animation:aperta 3.2s ease-in-out infinite}
-@keyframes aperta{50%{transform:scale(1.08)}}
-.fase .quando{font:700 13px "Chakra";letter-spacing:.22em;color:var(--brasa);text-transform:uppercase}
-.fase .quando i{font-style:normal;color:var(--gelo);background:var(--brasa);color:#160903;padding:3px 8px;margin-left:10px;letter-spacing:.14em}
-.fase h3{margin:6px 0 2px;font-size:24px}
-.fase .apelido{font:600 13px "Chakra";letter-spacing:.18em;text-transform:uppercase;color:var(--nevoa);margin-bottom:8px}
-.fase ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.fase li{font-size:14px;color:var(--gelo);background:var(--chapa);padding:6px 12px;border:1px solid var(--linha)}
-.nota{font-size:14px;margin-top:8px}
-@media(max-width:640px){.corda{padding-left:70px}.corda::before,.corda::after{left:20px}.fase .no{left:-74px;width:56px;height:56px}}
-@media(max-width:520px){.lema{letter-spacing:.14em;font-size:.82rem}}
-/* galeria */
-.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;margin-top:40px}
-.fotos a{aspect-ratio:16/9;overflow:hidden;display:block;background:#000}
-.fotos img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.16,1,.3,1),filter .4s;filter:saturate(.9)}
-.fotos a:hover img{transform:scale(1.07);filter:none}
-/* comandos e baixar */
-.teclas{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px 34px;margin-top:34px}
-.teclas div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--linha);padding:9px 0;font-size:15px;color:var(--nevoa)}
-.baixar{text-align:center;background:radial-gradient(70% 120% at 50% 100%,rgba(255,119,63,.2),transparent 70%)}
-.baixar .lead{margin-inline:auto}
-.baixar .acoes{opacity:1;animation:none}
-.req{font-size:14px;margin-top:22px}
-footer{border-top:1px solid var(--linha);padding:34px 0 50px;font-size:13.5px;color:var(--nevoa)}
-footer .miolo{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
-.surge{opacity:0;transform:translateY(26px);transition:opacity .9s ease-out,transform .9s cubic-bezier(.16,1,.3,1)}
-.surge.visto{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}.topo .fundo{animation:none}.surge{opacity:1;transform:none}}
-</style>
+<meta property="og:image" content="https://void3333.github.io/everest-simulator-game/fotos/r3/visao.webp">
+<link rel="alternate" hreflang="pt-BR" href="https://void3333.github.io/everest-simulator-game/index.html"><link rel="alternate" hreflang="en" href="https://void3333.github.io/everest-simulator-game/en.html">
+<link rel="stylesheet" href="site/estilo.css">
 </head>
 <body>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="no" viewBox="0 0 76 76"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M38 2V14C38 26 56 24 56 36C56 47 40 47 38 38C36 29 20 29 20 40C20 52 38 50 38 62V74" stroke="#05080b" stroke-width="15"/><path d="M38 2V14C38 26 56 24 56 36C56 47 40 47 38 38C36 29 20 29 20 40C20 52 38 50 38 62V74" stroke="currentColor" stroke-width="9"/><path d="M38 2V14C38 26 56 24 56 36C56 47 40 47 38 38C36 29 20 29 20 40C20 52 38 50 38 62V74" stroke="rgba(0,0,0,.32)" stroke-width="9" stroke-dasharray="3 6"/><path d="M41 30C46 31 49 34 49 37" stroke="#05080b" stroke-width="4"/></g></symbol></svg>
-
-<header class="barra" id="barra">
-  <a class="nome" href="#topo">EVEREST <b>SIMULATOR</b></a>
-  <nav>
-    <a href="#novo">Novidades</a>
-    <a href="#rota">Mapa</a>
-    <a href="#roteiro">Roteiro</a>
-    <a href="#fotos">Fotos</a>
-    <a href="#jogar">Como jogar</a>
-    <a class="baixa corte" href="#baixar">Baixar</a>
-  </nav>
-</header>
+<header class="barra" id="barra"><a class="nome" href="#topo">EVEREST <b>SIMULATOR</b></a><nav><a href="#novo">Novidades</a><a href="#rota">Mapa</a><a href="#juntos">Juntos</a><a class="sempre" href="roteiro.html">Roteiro</a><a class="sempre" href="en.html" hreflang="en" lang="en">English</a><a class="baixa corte sempre" href="#baixar">Baixar</a></nav></header>
+<div class="alti" id="alti" aria-hidden="true"><div><b id="cota">5.160 m</b><span id="lugar">Gorak Shep</span></div></div>
 
 <section class="topo" id="topo">
-  <div class="fundo"></div>
-  <canvas id="neve" aria-hidden="true"></canvas>
-  <div class="miolo">
-    <svg class="marca" viewBox="0 0 704 158" role="img" aria-label="Everest Simulator">
-      <defs>
-        <linearGradient id="luz" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-        <clipPath id="letras">
-          <path d="M0 14H84L77 33H23V51H69L62 70H23V89H79L86 108H0Z"/><path d="M91 14H117L142 79 166 14H191L153 108H130Z"/><path d="M199 14H282L275 33H222V51H268L261 70H222V89H282V108H199Z"/><path clip-rule="evenodd" d="M298 108V14H359L382 36V62L365 78 387 108H358L334 74 339 62H353L360 55V41L352 33H321V108Z"/><path d="M399 14H482L475 33H422V51H468L461 70H422V89H482V108H399Z"/><path d="M497 108L505 89H558L564 83V76L557 70H518L498 52V32L517 14H586L578 33H526L520 39V45L527 51H567L587 69V90L568 108Z"/><path d="M599 14H704L697 34H662V108H639V34H592Z"/>
-        </clipPath>
-      </defs>
+<img class="fundo" src="fotos/r3/visao.webp" alt="Alpinista na aresta final, acima do mar de nuvens" fetchpriority="high">
+<canvas id="neve" aria-hidden="true"></canvas>
+<h1 style="line-height:0"><svg class="marca" viewBox="0 0 704 158" role="img" aria-label="Everest Simulator">
+      
       <g fill="#fcfaf2">
         <path class="letra" style="--i:0" d="M0 14H84L77 33H23V51H69L62 70H23V89H79L86 108H0Z"/>
         <path class="letra" style="--i:1" d="M91 14H117L142 79 166 14H191L153 108H130Z"/>
@@ -196,185 +31,130 @@ footer .miolo{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-be
         <path class="letra" style="--i:5" d="M497 108L505 89H558L564 83V76L557 70H518L498 52V32L517 14H586L578 33H526L520 39V45L527 51H567L587 69V90L568 108Z"/>
         <path class="letra" style="--i:6" d="M599 14H704L697 34H662V108H639V34H592Z"/>
       </g>
-      <g clip-path="url(#letras)"><rect class="brilho" x="0" y="0" width="120" height="124" fill="url(#luz)" transform="skewX(-20)"/></g>
       <path class="pico" fill="#ff773f" d="M125 14H158L142 56Z"/>
       <g stroke="#fcfaf2" stroke-width="4" fill="none" stroke-linejoin="bevel">
         <path class="risco" style="--c:1500" d="M207 130H191L187 134V139L191 142H203L207 145V150L203 154H187M226 128V156M247 156V129L258 147 269 129V156M289 128V149L294 154H304L309 149V128M330 128V154H347M363 156L374 129 385 156M366 148H382M396 130H420M408 130V156M441 130H453L458 135V149L453 154H441L436 149V135ZM478 156V130H494L498 134V140L494 144H478M489 144L499 156"/>
       </g>
       <path class="regua e" stroke="#fcfaf2" stroke-width="2" d="M0 142H160"/>
       <path class="regua d" stroke="#fcfaf2" stroke-width="2" d="M528 142H704"/>
-    </svg>
-    <p class="lema">De Gorak Shep ao <b>teto do mundo</b></p>
-    <div class="medidas">
-      <div><b>16,4 km</b>de rota real</div>
-      <div><b>3.689 m</b>de subida</div>
-      <div><b>8.848,86 m</b>no cume</div>
-      <div><b>1 : 1</b>cada metro é um metro</div>
-    </div>
-    <div class="acoes">
-      <a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.4.2/Everest-1.4.2-Windows-Instalador.exe"><span>Baixar para Windows<small>Versão 1.4.2 · instalador · grátis</small></span></a>
-      <a class="botao fino corte" href="#novo"><span>O que há de novo<small>Sua trilha, marcas, chuva, conquistas</small></span></a>
-    </div>
-  </div>
-  <span class="desce" aria-hidden="true"></span>
-</section>
+    </svg></h1>
+<p>Suba a rota sul do Everest em primeira pessoa, em tamanho real: 16,4 km e 3.689 m de subida, da última aldeia ao cume.</p>
+<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe">Baixar para Windows<small>Versão 1.5.0, grátis</small></a><a class="botao fino corte" href="roteiro.html">Ver o caminho até 2028<small>Steam, cooperação e servidores de 20</small></a></div>
 
-<section id="jogo">
-  <div class="miolo surge">
-    <p class="olho">O jogo</p>
-    <h2>Uma montanha de verdade,<br>um passo de cada vez</h2>
-    <p class="lead">Você sai da última aldeia da trilha com uma câmera presa ao capacete e sobe a rota sul do Everest em primeira pessoa. O relevo vem de dados reais, o relógio corre, o corpo cobra cada metro e o cume é só metade do caminho.</p>
-    <div class="tres">
-      <article class="corte"><span class="n">01</span><h3>A montanha é o mapa</h3><p>Morena, Acampamento Base, Cascata do Khumbu, Western Cwm, Face do Lhotse, Colo Sul e a aresta final, na posição e na altitude em que existem.</p></article>
-      <article class="corte"><span class="n">02</span><h3>Andar é o jogo</h3><p>Lama, pedra solta, neve fofa e gelo azul seguram, afundam e rolam cada um do seu jeito. A carga pesa, a ladeira manda e o meio da trilha é o chão firme.</p></article>
-      <article class="corte"><span class="n">03</span><h3>O frio decide com você</h3><p>Água, comida, fôlego, calor e sono. Esperar, seguir ou descer custam coisas diferentes, e a barraca acesa é o lugar para onde voltar.</p></article>
-    </div>
-  </div>
 </section>
 
 <section id="novo">
-  <div class="miolo">
-    <div class="surge">
-      <p class="olho">Versão 1.4.2 · dezembro de 2026</p>
-      <h2>A sua própria trilha</h2>
-      <p class="lead">A montanha ficou aberta e passou a lembrar de quem anda nela. Esta versão também corrige a queda sem fim de quem entrava na barraca longe da trilha.</p>
-    </div>
-    <div class="grade">
-      <article class="cartao largo corte surge"><figure><img loading="lazy" src="fotos/v1.4.2/marcas.webp" alt="Bandeirinha vermelha e marco de pedras ao lado da trilha, na morena"></figure><div><h3>A montanha lembra de você</h3><p>O chão fica batido onde você passa, e a neve nova cobre o que ninguém usa. <span class="tecla">9</span> finca uma bandeirinha com o seu nome, a data e a altitude. <span class="tecla">0</span> ergue um marco de pedras. Tudo continua lá na próxima sessão, e a pé você vai aonde quiser.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.2/raio.webp" alt="Relâmpago ao longe sobre a morena, em tarde de aguaceiro"></figure><div><h3>Aguaceiro gelado</h3><p>Nas tardes de nuvem pode cair chuva, granizo miúdo e neve. O chão molha e seca, e o trovão chega depois do raio, conforme a distância.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.2/rajada.webp" alt="Poeira e nuvens numa rajada de vento na morena"></figure><div><h3>Ar e chão vivos</h3><p>Poeira na bota e nas rajadas, pedrinhas que saltam do passo, e pedras, barracas e neve soprada que aparecem de muito mais longe.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.2/comandos.webp" alt="Cartão de comandos aberto em Gorak Shep, com a barra de itens embaixo"></figure><div><h3>Visor de alpinismo</h3><p>Uma barra de itens que some sozinha e o cartão de comandos em <span class="tecla">F1</span>. Duas dificuldades: Montanhista, mais ligeira, e Realista, em tempo de verdade.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.2/conquistas.webp" alt="Coleção de conquistas ilustradas, por capítulo"></figure><div><h3>Conquistas ilustradas</h3><p>Os 33 marcos têm arte própria, progresso por capítulo e botão para ver no mapa, em números redondos até o cume. A carta ganhou trilha contínua e curvas de nível firmes.</p></div></article>
-    </div>
-    <div class="surge" style="margin-top:5rem">
-      <p class="olho">Versão 1.4.1 · dezembro de 2026</p>
-      <h2>O que entrou desde a 1.3.0</h2>
-      <p class="lead">A expedição agora começa em Gorak Shep, a 5.160 m, e tudo o que faltava para viver na montanha chegou junto: abrigo, fogo, noite e um guia para consultar.</p>
-    </div>
-    <div class="grade">
-      <article class="cartao largo corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/barraca-noite.webp" alt="Barraca amarela acesa na neve do Western Cwm, à noite"></figure><div><h3>A barraca é sua</h3><p>Parado num lugar plano, <span class="tecla">7</span> arma a barraca amarela ao seu lado. Ela fica onde foi armada, acende de noite e se vê de longe como um ponto de luz quente. <span class="tecla">E</span> entra: sentado no saco de dormir, de frente para a porta, o vento não chega.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/fogareiro.webp" alt="Fogareiro aceso dentro da barraca, com a panela de neve"></figure><div><h3>Fogareiro</h3><p>Dentro da barraca dá para derreter neve, fazer chá e café e comer. Cada coisa gasta gás e tempo, e devolve água, calor e fôlego.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/abrigo.webp" alt="Alpinista cavando o abrigo na neve, com a pá ao lado"></figure><div><h3>Abrigo cavado na neve</h3><p>Onde a neve é fofa e funda, <span class="tecla">8</span> cava um abrigo em duas horas de pá. Custa energia, e salva a noite quando a barraca não cabe.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/lanterna.webp" alt="Facho da lanterna de cabeça sobre o gelo da Cascata do Khumbu"></figure><div><h3>Lanterna e noite</h3><p>Facho com centro, coroa e derrame largo. O olho fecha quando você ilumina a neve aos pés e abre de novo ao olhar longe. Sem estourar.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/avancar.webp" alt="Aviso na tela: daqui dá para avançar no tempo até o Acampamento Base"></figure><div><h3>Avançar no tempo</h3><p>Depois de andar os primeiros 500 m de um trecho, <span class="tecla">5</span> leva ao fim dele. O relógio anda as horas da caminhada, e a fome, a sede e o cansaço cobram por elas. Trecho pulado não rende marco.</p></div></article>
-      <article class="cartao largo corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/guia.webp" alt="Guia do Montanhista aberto na página Avançar no tempo"></figure><div><h3>Guia do Montanhista</h3><p>Oito capítulos e mais de oitenta páginas dentro do jogo: como jogar, corpo, equipamento, abrigo, terreno, tempo, experiência e a história de cada lugar da rota. Todos os comandos numa página só.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/mapa.webp" alt="Carta topográfica da expedição, de Gorak Shep ao cume"></figure><div><h3>O mapa da expedição</h3><p>A carta mostra só o que existe: de Gorak Shep ao cume, com as montanhas em volta e o corte de altitude dos 16 km.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/chegada.webp" alt="Chegada ao Acampamento Base, com o nome do jogo na tela"></figure><div><h3>A chegada ao Base</h3><p>O nome do jogo entra na primeira chegada a pé ao Acampamento Base: a câmera sobe, aperta no cume, a noite passa e você acorda dentro da barraca.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/abertura.webp" alt="Gorak Shep na cena de abertura, com a câmera recém presa ao capacete"></figure><div><h3>Abertura dentro do jogo</h3><p>Sem vídeo: a câmera liga na sua mão, você a encaixa no capacete falando com a Dawa e sai andando por Gorak Shep. A letra nova, de cantos cortados como a logo, veste a interface inteira.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/dentro.webp" alt="Interior da barraca de dia, com as botas, o saco de dormir e a porta aberta"></figure><div><h3>Dentro da barraca</h3><p>Saco de dormir de pluma, isolante, caneca, garrafa térmica e a lamparina no teto. A porta fica aberta para a montanha, e o vento fica lá fora.</p></div></article>
-      <article class="cartao corte surge"><figure><img loading="lazy" src="fotos/v1.4.1/luzes.webp" alt="Luzes do Acampamento Base vistas de longe, à noite"></figure><div><h3>Luzes do Base</h3><p>De noite o acampamento é um punhado de pontos quentes na morena, e as lanternas de quem anda entre as barracas andam no passo de gente.</p></div></article>
-    </div>
-  </div>
+<div class="radio">
+<div>
+<h2>A montanha fala</h2>
+<p class="abre">Na versão 1.5.0 o rádio obedece ao relevo. Um morro no meio do caminho corta a conversa, a tempestade enche a voz de estática, e a legenda perde as mesmas palavras.</p>
+<p style="margin-top:16px">Mexa nos controles ao lado. A conta é a mesma do jogo, sem o frio, que gasta a bateria.</p>
+</div>
+<div class="caixa corte">
+<p class="fala" aria-live="off"><span class="quem" id="quem"></span><span id="dito"></span></p>
+<svg class="onda" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path id="fio" fill="none" stroke="#ff773f" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+<label for="longe"><span>Distância</span><output id="o1"></output></label><input type="range" id="longe" min="0" max="16" step=".5" value="6">
+<label for="morro"><span>Morro no caminho</span><output id="o2"></output></label><input type="range" id="morro" min="0" max="150" step="5" value="25">
+<label for="neva"><span>Tempestade</span><output id="o3"></output></label><input type="range" id="neva" min="0" max="100" step="5" value="10">
+<div class="acoes" style="margin-top:22px"><button class="botao fino corte" id="outra" style="border:0;cursor:pointer">Ouvir outra equipe</button></div>
+</div>
+</div>
+<div class="tira">
+<div><h3>A Dawa pensa</h3><p>Ela olha o seu frio, a água, a hora e o tempo que vem, e fala do mais grave primeiro. Lembra do que já avisou. <span class="tecla">U</span> pergunta o que ela acha.</p></div>
+<div><h3>Ela não sai da rota</h3><p>Se você insiste em sair, ela explica por que fica. <span class="tecla">Y</span> segue sem ela, e o reencontro é onde ela realmente estiver.</p></div>
+<div><h3>Três expedições de verdade</h3><p>Aurora, Cardeal e Vento Sul sobem, esperam, viram e voltam no mesmo tempo que você. O rádio só conta o que aconteceu.</p></div>
+<div><h3>417 falas novas</h3><p>Seis vozes sintéticas, feitas com ElevenLabs a partir de falas escritas para o jogo. Cada partida monta uma temporada diferente.</p></div>
+</div>
+</section>
+
+<section class="larga"><img loading="lazy" src="fotos/v1.5.0/lanternas.webp" alt="Pelo binóculo, de madrugada: a fila de lanternas de uma expedição sobe a base da Cascata do Khumbu"><div><h2>Aquelas luzes são gente</h2><p class="abre">De madrugada, no Acampamento Base, procure a Cascata do Khumbu com o binóculo. Cada ponto é a lanterna de alguém, no lugar em que o rádio diz que a equipe está.</p></div></section>
+
+<section id="jogo">
+<h2>Andar é o jogo</h2>
+<p class="abre">O chão muda o passo, o corpo cobra cada metro e o cume é só metade do caminho.</p>
+<div class="tira">
+<div><h3>Chão que responde</h3><p>Lama, pedra solta, neve fofa e gelo azul seguram, afundam e escorregam, cada um do seu jeito.</p></div>
+<div><h3>Corpo que cobra</h3><p>Água, comida, fôlego, calor e sono. Esperar, seguir ou descer custam coisas diferentes.</p></div>
+<div><h3>Um lugar para voltar</h3><p>Arme a barraca, derreta neve no fogareiro, faça chá. Onde ela não cabe, cave um abrigo na neve.</p></div>
+<div><h3>A montanha lembra</h3><p>O chão fica batido onde você passa. Bandeirinhas e marcos de pedra continuam lá na próxima sessão.</p></div>
+<div><h3>Sem parede</h3><p>A pé você vai aonde quiser, até a borda do mapa. O jogo avisa quando você sai da rota.</p></div>
+<div><h3>Um guia de verdade</h3><p>Mais de oitenta páginas dentro do jogo, do primeiro passo à história de cada lugar da rota.</p></div>
+</div>
 </section>
 
 <section id="rota">
-  <div class="miolo">
-    <div class="surge">
-      <p class="olho">A rota sul</p>
-      <h2>O mapa do jogo, para explorar aqui</h2>
-      <p class="lead">Relevo real da área da expedição. Arraste, aproxime com a roda do mouse e toque num ponto para ler a história do lugar, como ela aparece no Guia do Montanhista.</p>
-    </div>
-    <div class="mapa corte surge" id="mapa">
-      <div class="folha" id="folha"><img id="carta" src="site/mapa.webp" alt="Mapa de relevo de Gorak Shep ao cume do Everest" draggable="false"><svg id="tinta"></svg></div>
-      <div class="zoom"><button id="mais" aria-label="Aproximar">+</button><button id="menos" aria-label="Afastar">−</button><button id="tudo" aria-label="Ver tudo">◻</button></div>
-      <div class="ficha" id="ficha" hidden></div>
-      <span class="dica">Norte para cima · curvas a cada 100 m</span>
-    </div>
-    <div class="perfil corte surge"><svg id="perfil" viewBox="0 0 1000 250" role="img" aria-label="Perfil de altitude da rota"></svg></div>
-  </div>
+<h2>A rota inteira, aqui</h2>
+<p class="abre">Relevo real da área da expedição. Arraste, aproxime pelos botões e toque num ponto para ler a história do lugar.</p>
+<div class="mapa corte" id="mapa"><div class="folha" id="folha"><img id="carta" src="site/mapa.webp" alt="Mapa de relevo de Gorak Shep ao cume do Everest" draggable="false"><svg id="tinta"></svg></div><div class="zoom"><button id="mais" aria-label="Aproximar">+</button><button id="menos" aria-label="Afastar">−</button><button id="tudo" aria-label="Ver tudo">◻</button></div><div class="ficha" id="ficha" hidden></div></div>
+<svg class="perfil" id="perfil" viewBox="0 0 1000 250" role="img" aria-label="Perfil de altitude da rota"></svg>
+</section>
+
+<section id="juntos" class="juntos">
+<h2>Primeiro dois.<br>Depois vinte.</h2>
+<p class="abre">Hoje o jogo é para uma pessoa. A meta é abrir a cooperação em junho de 2027, com vocês dois amarrados na mesma corda, e os servidores para até vinte alpinistas em março de 2028.</p>
+<table><!-- tabela --><thead><tr><th></th><th>Dois a quatro</th><th>Até vinte</th></tr></thead><tbody><tr><th>Quem hospeda</th><td data-n="Dois a quatro">Um dos jogadores, sem servidor para pagar</td><td data-n="Até vinte">Servidor sem tela, oficial ou de quem quiser</td></tr><tr><th>Tempo</th><td data-n="Dois a quatro">Avança quando todos aceitam</td><td data-n="Até vinte">Corre igual para todos; quem sai descansa no campo</td></tr><tr><th>Montanha</th><td data-n="Dois a quatro">A da expedição de vocês</td><td data-n="Até vinte">Persistente, com temporada de oito semanas</td></tr><tr><th>Corda</th><td data-n="Dois a quatro">Todos podem se amarrar</td><td data-n="Até vinte">Cordadas de até cinco</td></tr><tr><th>Voz</th><td data-n="Dois a quatro">No ar de perto, no rádio de longe</td><td data-n="Até vinte">O mesmo, com canais</td></tr><tr><th>Entrar</th><td data-n="Dois a quatro">Convite ou código</td><td data-n="Até vinte">Sozinho ou em grupo, pela lista</td></tr><tr><th>Sair no meio</th><td data-n="Dois a quatro">O corpo se abriga e espera</td><td data-n="Até vinte">O corpo vai para o campo mais perto</td></tr><tr><th>Quem atrapalha</th><td data-n="Dois a quatro">Quem abriu a sala decide</td><td data-n="Até vinte">Bloqueio, denúncia, senha e moderação</td></tr></tbody><!-- /tabela --></table>
 </section>
 
 <section id="roteiro">
-  <div class="miolo">
-    <div class="surge">
-      <p class="olho">Roteiro</p>
-      <h2>Seis nós até a Steam, em 2028</h2>
-      <p class="lead">Como nos Nós da experiência do jogo, cada etapa é um nó na corda. O jogo cresce um nó por vez, e cada nó só aperta depois de jogado. A ordem é o plano de hoje e pode mudar com o que a montanha ensinar.</p>
-    </div>
-    <div class="corda" id="corda">
-      <div class="fase agora surge"><svg class="no" viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><span class="quando">Dezembro de 2026 <i>Estamos aqui</i></span><h3>Nó Oito</h3><p class="apelido">Viver na montanha · versão 1.4.2</p><p>O primeiro nó, o que prende você à corda. De Gorak Shep ao cume, com barraca, fogareiro, abrigo de neve, Guia do Montanhista, avançar no tempo, lanterna e noite refeitas.</p></div>
-      <div class="fase surge"><svg class="no" viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><span class="quando">2027</span><h3>Volta do Fiel</h3><p class="apelido">A montanha de perto e de longe</p><p>O nó da ancoragem: chão firme antes de tudo. A imagem dá o salto, e o jogo tem de parecer o lugar.</p><ul><li>Sem engasgos</li><li>Chão detalhado ao longe</li><li>Sombra de contato e luz que rebate</li><li>Nuvens com volume e horas douradas</li><li>Morena de granito, gelo azul, neve nos corredores</li><li>Câmera de capacete, nitidez e foco</li></ul></div>
-      <div class="fase surge"><svg class="no" viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><span class="quando">2027</span><h3>Prusik</h3><p class="apelido">Escalar</p><p>O nó que sobe a corda. Cada setor ganha o seu verbo, para a mão fazer mais do que andar.</p><ul><li>Escadas da Cascata do Khumbu</li><li>Piolets na Face do Lhotse</li><li>Cordas e ancoragens que ficam na montanha</li><li>Variantes de rota</li><li>Kala Patthar</li></ul></div>
-      <div class="fase surge"><svg class="no" viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><span class="quando">2027 → 2028</span><h3>Borboleta Alpina</h3><p class="apelido">A expedição inteira</p><p>O nó do meio da corda, o da cordada. O dia passa a ter objetivo, e o cume vira decisão.</p><ul><li>Rodízios de aclimatação</li><li>Previsão do tempo e janela de cume</li><li>Sobrevivência refeita</li><li>Alpinistas que andam como alpinistas</li><li>Som por piso, vento com direção</li><li>Interface nova</li></ul></div>
-      <div class="fase surge"><svg class="no" viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><span class="quando">2028</span><h3>Pescador Duplo</h3><p class="apelido">Juntos · multijogador</p><p>O nó que une duas cordas. A mesma corda, a mesma tempestade, com quem você chamar.</p><ul><li>Cooperação para 2 a 4 pessoas</li><li>Demo jogável</li></ul></div>
-      <div class="fase surge"><svg class="no" viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><span class="quando">2028</span><h3>Lais de Guia</h3><p class="apelido">Lançamento na Steam</p><p>O nó que não corre: a chegada. Salas, convites, conquistas e saves pela Steam. Até lá, o jogo continua grátis aqui, versão por versão.</p></div>
-    </div>
-    <p class="nota surge">O nome do nó em que o jogo está aparece no canto da tela, ao lado da versão.</p>
-  </div>
+<h2>Seis nós até a chegada</h2>
+<p class="abre">Cada etapa é um nó na mesma corda, com os nós que você dá dentro do jogo. Gire, desça pela corda e abra as versões. O acesso antecipado na Steam é a meta de outubro de 2027, e a versão completa, a de outubro de 2028.</p>
+<div class="palco" id="palco"></div>
+<ol class="nos" id="nos"><!-- nos --><li class="aqui"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Nó Oito</h3><time>dezembro de 2026 a fevereiro de 2027. Estamos aqui.</time></div><p><b>Viver na montanha.</b> O nó que prende você à corda. Antes de chamar alguém, a montanha de uma pessoa precisa convencer. <a href="roteiro.html#no1">Ver as 3 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Volta do Fiel</h3><time>março a maio de 2027</time></div><p><b>Imagem e chão firme.</b> O nó da ancoragem. A imagem dá o salto, o jogo fala inglês e a página da loja abre. <a href="roteiro.html#no2">Ver as 3 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Pescador Duplo</h3><time>junho a setembro de 2027</time></div><p><b>Dois na corda.</b> O nó que une duas cordas. É aqui que o jogo encontra o motivo para ser contado a alguém. <a href="roteiro.html#no3">Ver as 4 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Prusik</h3><time>outubro de 2027 a janeiro de 2028</time></div><p><b>A expedição inteira.</b> O nó que sobe a corda e segura quando ela puxa. O jogo abre em acesso antecipado e passa a crescer com quem joga. <a href="roteiro.html#no4">Ver as 4 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Borboleta Alpina</h3><time>fevereiro a agosto de 2028</time></div><p><b>Vinte na montanha.</b> O nó do meio da corda, o que deixa muita gente presa na mesma linha. Sozinhos, em dupla ou em cordadas, no mesmo Everest. <a href="roteiro.html#no5">Ver as 6 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Lais de Guia</h3><time>setembro a dezembro de 2028</time></div><p><b>A chegada.</b> O nó que não corre. Tudo que o jogo prometeu, inteiro, no mesmo lugar. <a href="roteiro.html#no6">Ver as 3 versões</a></p></li><!-- /nos --></ol>
+<div class="acoes"><a class="botao corte" href="roteiro.html">Abrir o roteiro completo<small>Mês a mês, com o que falta em cada versão</small></a></div>
 </section>
 
 <section id="fotos">
-  <div class="miolo">
-    <div class="surge"><p class="olho">Diário de subida</p><h2>Fotos tiradas dentro do jogo</h2></div>
-    <div class="fotos surge" id="galeria"></div>
-  </div>
+<h2>Tiradas dentro do jogo</h2>
+<div class="fotos"><figure class="g"><img loading="lazy" src="fotos/v1.4.1/cwm.webp" alt="O Western Cwm de dia"><figcaption>O Western Cwm de dia</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/marcas.webp" alt="Bandeirinha e marco de pedras na morena"><figcaption>Bandeirinha e marco de pedras na morena</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.1/dentro.webp" alt="Dentro da barraca"><figcaption>Dentro da barraca</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/barraca-noite.webp" alt="A sua barraca acesa na neve"><figcaption>A sua barraca acesa na neve</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/colo.webp" alt="O Colo Sul"><figcaption>O Colo Sul</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.3.0/gelo.webp" alt="Gelo azul em ladeira"><figcaption>Gelo azul em ladeira</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/raio.webp" alt="Relâmpago ao longe, em tarde de aguaceiro"><figcaption>Relâmpago ao longe, em tarde de aguaceiro</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/r2/horizonte.webp" alt="Sol sobre o mar de nuvens"><figcaption>Sol sobre o mar de nuvens</figcaption></figure></div>
 </section>
 
 <section id="jogar">
-  <div class="miolo surge">
-    <p class="olho">Como jogar</p>
-    <h2>Comandos principais</h2>
-    <div class="teclas">
-      <div><span>Andar e olhar</span><span><span class="tecla">W</span><span class="tecla">A</span><span class="tecla">S</span><span class="tecla">D</span> mouse</span></div>
-      <div><span>Ritmo do passo</span><span>roda do mouse</span></div>
-      <div><span>Apressar, agachar</span><span><span class="tecla">Shift</span><span class="tecla">Ctrl</span></span></div>
-      <div><span>Andar automático</span><span class="tecla">T</span></div>
-      <div><span>Beber, comer, oxigênio, agasalho</span><span><span class="tecla">1</span><span class="tecla">2</span><span class="tecla">3</span><span class="tecla">4</span></span></div>
-      <div><span>Avançar no tempo</span><span class="tecla">5</span></div>
-      <div><span>Barraca, cavar abrigo</span><span><span class="tecla">7</span><span class="tecla">8</span></span></div>
-      <div><span>Entrar e sair, descansar</span><span><span class="tecla">E</span><span class="tecla">R</span></span></div>
-      <div><span>Lanterna, aquecer as mãos</span><span><span class="tecla">F</span><span class="tecla">G</span></span></div>
-      <div><span>Mapa, binóculo</span><span><span class="tecla">M</span><span class="tecla">B</span></span></div>
-      <div><span>Caderno, GPS, relógio</span><span><span class="tecla">J</span><span class="tecla">N</span><span class="tecla">Tab</span></span></div>
-      <div><span>Terceira pessoa, foto</span><span><span class="tecla">V</span><span class="tecla">P</span></span></div>
-    </div>
-    <p class="nota">A lista completa fica no Guia do Montanhista, dentro do jogo, e na pausa.</p>
-  </div>
+<h2>Comandos</h2>
+<div class="teclas"><div><span>Andar e olhar</span><span><span class="tecla">W</span><span class="tecla">A</span><span class="tecla">S</span><span class="tecla">D</span> mouse</span></div><div><span>Ritmo do passo</span><span> roda do mouse</span></div><div><span>Apressar, agachar</span><span><span class="tecla">Shift</span><span class="tecla">Ctrl</span></span></div><div><span>Andar automático</span><span><span class="tecla">T</span></span></div><div><span>Falar com a Dawa ou o Base</span><span><span class="tecla">U</span></span></div><div><span>Seguir sem a Dawa</span><span><span class="tecla">Y</span></span></div><div><span>Trocar quem vai na frente</span><span><span class="tecla">L</span></span></div><div><span>Beber, comer, oxigênio, agasalho</span><span><span class="tecla">1</span><span class="tecla">2</span><span class="tecla">3</span><span class="tecla">4</span></span></div><div><span>Avançar no tempo</span><span><span class="tecla">5</span></span></div><div><span>Barraca, cavar abrigo</span><span><span class="tecla">7</span><span class="tecla">8</span></span></div><div><span>Bandeirinha, marco de pedras</span><span><span class="tecla">9</span><span class="tecla">0</span></span></div><div><span>Entrar e sair, descansar</span><span><span class="tecla">E</span><span class="tecla">R</span></span></div><div><span>Lanterna, aquecer as mãos</span><span><span class="tecla">F</span><span class="tecla">G</span></span></div><div><span>Mapa, binóculo</span><span><span class="tecla">M</span><span class="tecla">B</span></span></div><div><span>Caderno, GPS, relógio</span><span><span class="tecla">J</span><span class="tecla">N</span><span class="tecla">Tab</span></span></div><div><span>Ver de fora, foto</span><span><span class="tecla">V</span><span class="tecla">P</span></span></div><div><span>Todos os comandos</span><span><span class="tecla">F1</span></span></div></div>
 </section>
 
 <section class="baixar" id="baixar">
-  <div class="miolo surge">
-    <p class="olho" style="justify-content:center">Grátis · Windows 64 bits</p>
-    <h2>Suba hoje</h2>
-    <p class="lead">O instalador escolhe a pasta, cria os atalhos e guarda seus saves fora da pasta do jogo. Quem preferir leva a versão portátil, um arquivo só.</p>
-    <div class="acoes">
-      <a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.4.2/Everest-1.4.2-Windows-Instalador.exe"><span>Baixar o instalador<small>Everest Simulator 1.4.2</small></span></a>
-      <a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.4.2/Everest-1.4.2-Windows.exe"><span>Versão portátil<small>Sem instalar</small></span></a>
-      <a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases"><span>Todas as versões<small>Notas de cada uma</small></span></a>
-    </div>
-    <p class="req">Precisa de Windows 64 bits e placa de vídeo com Vulkan. Feito e medido numa RTX 2060.</p>
-  </div>
+<h2>Suba hoje</h2>
+<p class="abre">Grátis, para Windows 64 bits. O instalador cria os atalhos e guarda os seus saves fora da pasta do jogo.</p>
+<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe">Baixar o instalador<small>Everest Simulator 1.5.0</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows.exe">Versão portátil<small>Um arquivo, sem instalar</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases">Versões anteriores<small>E as notas de cada uma</small></a></div>
+<p class="nota">Precisa de placa de vídeo com Vulkan. Medido só numa RTX 2060. O jogo está em português e terá versão em inglês antes do lançamento final.</p>
 </section>
 
-<footer>
-  <div class="miolo">
-    <span>Everest Simulator · feito em Godot 4.8 · relevo de dados abertos (Copernicus GLO-30 e OpenStreetMap)</span>
-    <span>Letras Chakra Petch e IBM Plex Sans, sob a SIL Open Font License 1.1 · <a href="CREDITOS.txt">créditos</a> · <a href="https://github.com/void3333/everest-simulator-game">GitHub</a></span>
-  </div>
-</footer>
+<footer><span>Everest Simulator, feito em Godot 4.8. Relevo de dados abertos: Copernicus GLO-30 e OpenStreetMap.</span><span>Vozes e parte dos modelos foram feitas com inteligência artificial. Letras Chakra Petch e IBM Plex Sans, sob a SIL Open Font License 1.1.</span><span><a href="CREDITOS.txt">Créditos</a> · <a href="https://github.com/void3333/everest-simulator-game">GitHub</a></span></footer>
 
 <script>
-// barra, paralaxe e entradas
-const barra=document.getElementById('barra');
-addEventListener('scroll',()=>{barra.classList.toggle('rolou',scrollY>40);document.documentElement.style.setProperty('--rola',Math.min(scrollY,900))},{passive:true});
-const olho=new IntersectionObserver(v=>v.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');olho.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.surge').forEach(e=>olho.observe(e));
-
+const $=i=>document.getElementById(i);
+// barra e altímetro
+let marcos=[['Gorak Shep',5160],['Cume do Everest',8849]];
+const rola=()=>{const r=document.documentElement,u=Math.min(1,Math.max(0,scrollY/(r.scrollHeight-innerHeight))),a=5160+u*3688.86;
+$('barra').classList.toggle('rolou',scrollY>40);$('alti').classList.toggle('vivo',scrollY>innerHeight*.5);$('alti').style.setProperty('--sobe',u);
+$('cota').textContent=Math.round(a).toLocaleString('pt-BR')+' m';let l=marcos[0][0];for(const m of marcos)if(a>=m[1]-1)l=m[0];$('lugar').textContent=l};
+addEventListener('scroll',rola,{passive:true});rola();
 // neve soprada de lado
 (()=>{const c=document.getElementById('neve');if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const x=c.getContext('2d');let w,h,f=[];
 const mede=()=>{w=c.width=c.clientWidth;h=c.height=c.clientHeight;f=Array.from({length:Math.round(w/9)},()=>({x:Math.random()*w,y:Math.random()*h,r:.4+Math.random()*1.5,v:.5+Math.random()*1.6}))};
 mede();addEventListener('resize',mede);
 (function quadro(){if(scrollY<innerHeight){x.clearRect(0,0,w,h);x.fillStyle='rgba(255,255,255,.75)';for(const p of f){p.x+=p.v*2.2;p.y+=p.v*.55+Math.sin(p.x*.01)*.3;if(p.x>w+5){p.x=-5;p.y=Math.random()*h}if(p.y>h+5)p.y=-5;x.globalAlpha=.25+p.r*.3;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}}requestAnimationFrame(quadro)})()})();
 
-// a corda fica laranja até o nó em que estamos
-(()=>{const c=document.getElementById('corda'),a=c.querySelector('.agora');const mede=()=>c.style.setProperty('--feito',(a.offsetTop+40)+'px');mede();addEventListener('resize',mede)})();
-
-// galeria
-const FOTOS=[['fotos/v1.4.1/cwm.webp','O Western Cwm de dia'],['fotos/v1.4.1/colo.webp','O Colo Sul'],['fotos/v1.4.1/barraca.webp','As barracas do Acampamento Base, de dia'],['fotos/r2/base.webp','Amanhecer no Acampamento Base'],['fotos/r2/noite.webp','Barracas acesas sob o céu estrelado'],['fotos/v1.2.6/escada.webp','A fenda e as cordas do Khumbu'],['fotos/v1.3.0/gelo.webp','Gelo azul em ladeira'],['fotos/r2/campo.webp','Campo 4'],['fotos/r2/colo.webp','Madrugada no Colo Sul'],['fotos/r2/horizonte.webp','Sol sobre o mar de nuvens'],['fotos/r2/relogio.webp','O relógio no pulso'],['fotos/r3/visao.webp','A aresta acima das nuvens']];
-document.getElementById('galeria').innerHTML=FOTOS.map(f=>`<a href="${f[0]}" target="_blank" rel="noopener"><img loading="lazy" src="${f[0]}" alt="${f[1]}" title="${f[1]}"></a>`).join('');
-
+// o rádio, com a mesma conta de game/radio.gd
+(()=>{
+const FALAS=[['Aurora','Base, Aurora. A gente virou. Tá todo mundo inteiro, e a gente virou.'],['Cardeal','Base, Cardeal. Chegamos no Campo 3. A parede tá puro gelo.'],['Vento Sul','Base, Vento Sul. Fechou tudo. A gente vai jogar baralho e esperar.'],['Acampamento Base','Copiado. Uma da tarde é o limite. Me prometam.'],['Aurora','Base, Aurora. Dez da noite. Estamos saindo do Colo Sul.']];
+let n=0,q=1;
+const sorteio=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
+const fura=()=>{const t=FALAS[n][1];if(q<.22)return null;if(q>=.72)return t;
+const r=sorteio(91+n*37),e=(a,b)=>a+(b-a)*r(),ruim=Math.min(1,(.72-q)/.5),f=[];let u=e(.1,.3);
+while(u<.97){const d=e(.03,.05+.13*ruim);f.push([u,u+d]);u+=d+e(.12,.46-.24*ruim)}
+let c=0;const s=[];for(const p of t.split(' ')){const m=(c+p.length/2)/t.length;c+=p.length+1;if(f.some(x=>m>=x[0]&&m<=x[1])){if(s[s.length-1]!=='…')s.push('…')}else s.push(p)}return s.join(' ')};
+const conta=()=>{const d=+$('longe').value,h=+$('morro').value,w=+$('neva').value/100;
+q=Math.max(h>0?.03:0,Math.exp(-h/75))/(1+(d/11)**2)*(1-.45*w);
+$('o1').textContent=d.toLocaleString('pt-BR')+' km';$('o2').textContent=h?h+' m acima da linha':'nenhum';$('o3').textContent=Math.round(w*100)+'%';
+const t=fura();$('quem').textContent=FALAS[n][0]+', sinal '+Math.round(q*100)+'%';$('dito').innerHTML=t===null?'<i>Só chiado.</i>':t.replace(/…/g,'<i>…</i>')};
+['longe','morro','neva'].forEach(i=>$(i).oninput=conta);$('outra').onclick=()=>{n=(n+1)%FALAS.length;conta()};conta();
+const parado=matchMedia('(prefers-reduced-motion:reduce)').matches;let t=0,visivel=false;
+const risca=()=>{let p='';for(let x=0;x<=600;x+=4){const v=Math.sin(x*.045+t)*Math.sin(x*.011-t*.6)*30*q,c=(Math.random()-.5)*46*(1-q);p+=(x?'L':'M')+x+' '+(35+v+c).toFixed(1)}$('fio').setAttribute('d',p);t+=.12;if(visivel&&!parado)setTimeout(()=>requestAnimationFrame(risca),45)};
+risca();new IntersectionObserver(e=>{const a=visivel;visivel=e[0].isIntersecting;if(visivel&&!a)risca()}).observe($('fio').parentNode)})();
 // mapa e perfil
-fetch('site/dados.json').then(r=>r.json()).then(d=>{
+fetch('site/dados.json').then(r=>r.json()).then(d=>{marcos=d.marcos.map(m=>[m.nome.split(' · ')[0],m.alt]);rola();
   const caixa=document.getElementById('mapa'),folha=document.getElementById('folha'),tinta=document.getElementById('tinta'),ficha=document.getElementById('ficha'),carta=document.getElementById('carta');
   carta.width=d.w;carta.height=d.h;tinta.setAttribute('viewBox',`0 0 ${d.w} ${d.h}`);tinta.setAttribute('width',d.w);tinta.setAttribute('height',d.h);
   const fio=d.rota.map(p=>p.join(',')).join(' ');
@@ -393,7 +173,7 @@ fetch('site/dados.json').then(r=>r.json()).then(d=>{
   caixa.addEventListener('pointerdown',e=>{if(e.target.closest('.zoom'))return;pega={x:e.clientX-tx,y:e.clientY-ty};andou=0;caixa.setPointerCapture(e.pointerId);caixa.classList.add('pega')});
   caixa.addEventListener('pointermove',e=>{if(!pega)return;andou+=Math.abs(e.movementX)+Math.abs(e.movementY);tx=e.clientX-pega.x;ty=e.clientY-pega.y;poe()});
   caixa.addEventListener('pointerup',e=>{caixa.classList.remove('pega');const era=pega;pega=null;if(era&&andou<6){const alvo=document.elementFromPoint(e.clientX,e.clientY);const g=alvo&&alvo.closest('.pino');if(g)abre(+g.dataset.i)}});
-  caixa.addEventListener('wheel',e=>{e.preventDefault();const r=caixa.getBoundingClientRect();aproxima(e.deltaY<0?1.2:1/1.2,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+  caixa.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();const r=caixa.getBoundingClientRect();aproxima(e.deltaY<0?1.2:1/1.2,e.clientX-r.left,e.clientY-r.top)},{passive:false});
   document.getElementById('mais').onclick=()=>aproxima(1.4,caixa.clientWidth/2,caixa.clientHeight/2);
   document.getElementById('menos').onclick=()=>aproxima(1/1.4,caixa.clientWidth/2,caixa.clientHeight/2);
   const inteiro=()=>{k=minimo();const m=d.rota[Math.floor(d.rota.length/2)];tx=caixa.clientWidth/2-m[0]*k;ty=caixa.clientHeight/2-m[1]*k;poe()};
@@ -405,5 +185,6 @@ fetch('site/dados.json').then(r=>r.json()).then(d=>{
   P.addEventListener('click',e=>{if(e.target.dataset.i!==undefined){abre(+e.target.dataset.i);caixa.scrollIntoView({behavior:'smooth',block:'center'})}});
 });
 </script>
+<script src="site/nos.js"></script>
 </body>
 </html>

@@ -1,0 +1,196 @@
+@font-face{font-family:"Chakra";src:url(fontes/ChakraPetch-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:"Chakra";src:url(fontes/ChakraPetch-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:"Plex";src:url(fontes/IBMPlexSans.ttf);font-weight:100 700;font-display:swap}
+:root{--fundo:#070b10;--chapa:#0d141b;--linha:#22303b;--gelo:#f1f5f6;--nevoa:#a9b7c0;--brasa:#ff773f;--margem:clamp(20px,6vw,104px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--fundo);color:var(--gelo);font:400 17px/1.62 "Plex",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--brasa);outline-offset:3px}
+h1,h2,h3{font-family:"Chakra","Plex",sans-serif;font-weight:700;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,68px)}
+h3{font-size:clamp(20px,1.9vw,26px);line-height:1.2}
+p{color:var(--nevoa);max-width:64ch;text-wrap:pretty}
+b,strong{color:var(--gelo);font-weight:600}
+section{padding:clamp(64px,8.5vw,124px) var(--margem);position:relative}
+.abre{font-size:clamp(18px,1.5vw,21px);margin-top:22px}
+.corte{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+.botao{display:inline-block;padding:17px 28px;font:700 17px/1.2 "Chakra";text-decoration:none;background:var(--brasa);color:#160903;transition:filter .2s}
+.botao:hover{filter:brightness(1.14)}
+.botao small{display:block;font:500 13px/1.3 "Plex";margin-top:3px;opacity:.8}
+.botao.fino{background:rgba(255,255,255,.09);color:var(--gelo)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.tecla{display:inline-block;min-width:27px;padding:1px 7px;margin:0 2px;border:1px solid rgba(255,255,255,.42);border-radius:4px;font:600 14px/1.5 "Chakra";text-align:center;color:var(--gelo)}
+/* barra */
+.barra{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--margem);transition:background .3s}
+.barra.rolou,.barra.firme{background:rgba(7,11,16,.92)}
+.barra .nome{font:700 17px/1 "Chakra";text-decoration:none;white-space:nowrap}
+.barra .nome b{color:var(--brasa);font-weight:700}
+.barra nav{display:flex;gap:26px;align-items:center}
+.barra nav a{font:600 15px/1 "Chakra";text-decoration:none;color:var(--gelo)}
+.barra nav a:hover{color:var(--brasa)}
+.barra nav a.baixa{color:#160903;background:var(--brasa);padding:11px 17px}
+@media(max-width:900px){.barra nav a:not(.sempre){display:none}}
+/* altímetro: sobe com a página */
+.alti{position:fixed;right:22px;top:50%;z-index:40;height:58vh;width:1px;background:rgba(255,255,255,.3);transform:translateY(-50%);opacity:0;transition:opacity .4s;pointer-events:none}
+.alti.vivo{opacity:1}
+.alti div{position:absolute;right:0;bottom:calc(var(--sobe,0)*100%);transform:translateY(50%);text-align:right;white-space:nowrap;padding-right:16px;font:600 15px/1.25 "Chakra";font-variant-numeric:tabular-nums;text-shadow:0 1px 6px #000,0 0 14px #000}
+.alti div::after{content:"";position:absolute;right:-5px;top:9px;width:16px;height:3px;background:var(--brasa)}
+.alti span{display:block;font:400 12px/1.3 "Plex";color:var(--nevoa)}
+@media(max-width:1240px){.alti{display:none}}
+footer{padding:48px var(--margem) 60px;border-top:1px solid var(--linha);font-size:14px;color:var(--nevoa);display:grid;gap:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* ------------------------------------------------ página inicial */
+.topo{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(40px,7vh,84px);isolation:isolate;overflow:hidden}
+.topo .fundo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.topo::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,11,16,.55),transparent 26%,transparent 55%,rgba(7,11,16,.6) 84%,var(--fundo)),linear-gradient(90deg,transparent 40%,rgba(7,11,16,.55) 75%)}
+.topo canvas{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.topo>h1,.topo>p,.topo>.acoes{width:min(620px,100%);margin-left:auto}
+@media(max-width:900px){.topo>h1,.topo>p,.topo>.acoes{margin-left:0}}
+.marca{width:100%;overflow:visible;filter:drop-shadow(0 10px 40px rgba(0,0,0,.6))}
+.topo p{color:var(--gelo);font-size:clamp(18px,1.7vw,23px);line-height:1.45;margin-top:26px;max-width:none;text-shadow:0 1px 12px #000}
+/* rádio */
+.radio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,100px);align-items:center}
+.caixa{background:var(--chapa);padding:clamp(24px,3vw,44px)}
+.fala{min-height:7.2em;font:500 clamp(20px,1.9vw,27px)/1.45 "Plex";color:#f6d9b0;max-width:none}
+.fala .quem{display:block;font:600 15px/1.4 "Chakra";color:var(--nevoa);margin-bottom:8px}
+.fala i{font-style:normal;color:#5d6b75}
+.onda{display:block;width:100%;height:70px;margin:18px 0}
+.caixa label{display:flex;justify-content:space-between;gap:14px;font:600 15px "Chakra";color:var(--gelo);margin-top:16px}
+.caixa output{color:var(--brasa);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:30px;accent-color:var(--brasa);cursor:pointer}
+.tira{display:grid;gap:34px 56px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));margin-top:clamp(56px,7vw,100px)}
+.tira h3{margin-bottom:8px}
+/* foto larga com texto por cima */
+.larga{padding:0;min-height:min(92vh,56vw);display:flex;align-items:flex-end;isolation:isolate}
+.larga>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.larga::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--fundo),transparent 18%,transparent 40%,rgba(7,11,16,.86) 80%,var(--fundo))}
+.larga div{padding:44vh var(--margem) clamp(36px,6vw,80px)}
+.larga p{color:var(--gelo)}
+/* mapa */
+.mapa{position:relative;margin-top:44px;height:min(74vh,700px);background:#05080b;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none}
+.mapa.pega{cursor:grabbing}
+.mapa .folha{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.mapa .folha img{max-width:none;pointer-events:none}
+.mapa .folha svg{position:absolute;inset:0;overflow:visible}
+.mapa .trilha{fill:none;stroke:var(--brasa);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.mapa .trilha.sombra{stroke:#000;stroke-width:7;opacity:.55}
+.pino{cursor:pointer}
+.pino circle{fill:var(--fundo);stroke:var(--gelo);stroke-width:2;vector-effect:non-scaling-stroke}
+.pino:hover circle,.pino.vivo circle{fill:var(--brasa);stroke:#fff}
+.pino text{font:600 13px "Chakra";fill:var(--gelo);paint-order:stroke;stroke:#05080b;stroke-width:4px;pointer-events:none}
+.mapa .zoom{position:absolute;right:14px;top:14px;display:grid;gap:6px;z-index:3}
+.mapa .zoom button{width:44px;height:44px;border:1px solid var(--linha);background:rgba(7,11,16,.9);color:var(--gelo);font:700 20px "Chakra";cursor:pointer}
+.mapa .zoom button:hover{color:var(--brasa)}
+.ficha{position:absolute;left:14px;top:14px;z-index:4;width:min(420px,calc(100% - 86px));max-height:calc(100% - 28px);overflow:auto;background:rgba(7,11,16,.95);padding:22px 24px;cursor:auto}
+.ficha .cota{font:600 15px "Chakra";color:var(--brasa);margin:6px 0 12px}
+.ficha p{font-size:16px;margin-top:9px}
+.ficha .passa{display:flex;gap:8px;margin-top:16px}
+.ficha .passa button{flex:1;padding:11px 4px;border:1px solid var(--linha);background:none;color:var(--gelo);font:600 14px "Chakra";cursor:pointer}
+.ficha .passa button:hover{color:var(--brasa)}
+.perfil{width:100%;height:auto;overflow:visible;margin-top:34px}
+.perfil .area{fill:url(#sobe)}
+.perfil .fio{fill:none;stroke:var(--brasa);stroke-width:2;vector-effect:non-scaling-stroke}
+.perfil text{font:600 11px "Chakra";fill:var(--nevoa)}
+.perfil .p{fill:var(--gelo);cursor:pointer}
+.perfil .p:hover,.perfil .p.vivo{fill:var(--brasa)}
+@media(max-width:700px){.perfil{display:none}}
+/* juntos */
+.juntos table{width:100%;border-collapse:collapse;margin-top:52px}
+.juntos th,.juntos td{text-align:left;vertical-align:top;padding:17px 26px 17px 0;border-top:1px solid var(--linha);color:var(--nevoa)}
+.juntos thead th{border:0;font:700 clamp(19px,2vw,28px)/1.2 "Chakra";color:var(--gelo)}
+.juntos tbody th{font:600 16px/1.6 "Chakra";color:var(--gelo);width:18%}
+@media(max-width:700px){.juntos thead{display:none}.juntos tr{display:block;border-top:1px solid var(--linha);padding:14px 0}.juntos tbody th,.juntos td{display:block;width:auto;border:0;padding:3px 0}.juntos td::before{content:attr(data-n) ": ";color:var(--gelo);font-weight:600}}
+/* corda com seis nós */
+.nos{list-style:none;padding:0;margin-top:60px;position:relative}
+.nos::before{content:"";position:absolute;left:32px;top:12px;bottom:40px;width:10px;border-radius:5px;background:repeating-linear-gradient(-38deg,#8d99a1 0 5px,#5c6870 5px 10px)}
+.nos li{position:relative;padding:0 0 46px 104px;display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,2fr);gap:6px 44px}
+.nos svg{position:absolute;left:0;top:-14px;width:74px;height:74px;color:#8d99a1}
+.nos .aqui svg{color:var(--brasa)}
+.nos time{display:block;color:var(--nevoa);font-size:16px;margin-top:4px}
+.nos .aqui time{color:var(--brasa)}
+@media(max-width:760px){.nos li{grid-template-columns:1fr;padding-left:84px}.nos::before{left:22px}.nos svg{left:-10px}}
+/* fotos */
+.fotos{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:44px}
+.fotos figure{grid-column:span 2;position:relative;overflow:hidden}
+.fotos figure.g{grid-column:span 4}
+.fotos img{width:100%;height:100%;min-height:190px;object-fit:cover}
+.fotos figcaption{position:absolute;inset:auto 0 0 0;padding:40px 16px 12px;font-size:15px;line-height:1.35;background:linear-gradient(transparent,rgba(7,11,16,.88))}
+@media(max-width:760px){.fotos figure,.fotos figure.g{grid-column:span 6}}
+/* comandos */
+.teclas{columns:3 300px;column-gap:56px;margin-top:36px}
+.teclas div{break-inside:avoid;display:flex;justify-content:space-between;gap:16px;padding:10px 0;color:var(--nevoa)}
+.teclas div>span:last-child{white-space:nowrap}
+.baixar{padding-bottom:clamp(90px,12vw,180px)}
+.nota{margin-top:26px;font-size:15px}
+
+/* ------------------------------------------------ roteiro.html */
+.rot-topo{padding-top:150px;padding-bottom:60px}
+.rot-topo h1{font-size:clamp(40px,7vw,96px)}
+.medida{display:flex;align-items:center;gap:18px;margin-top:34px;font:600 16px "Chakra"}
+.medida i{flex:0 1 460px;height:10px;background:var(--linha);position:relative}
+.medida i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--feito);min-width:4px;background:var(--brasa)}
+.colunas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px 60px;margin-top:34px;padding:0;list-style:none}
+.colunas li{color:var(--nevoa)}
+.lisa{padding-top:0;padding-bottom:clamp(60px,8vw,110px)}
+.lisa h2{font-size:clamp(28px,3.4vw,46px)}
+.corpo{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(30px,5vw,90px);padding-top:0}
+.indice{position:sticky;top:90px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;font-size:15px;line-height:1.35}
+.indice b{display:block;margin:18px 0 5px;font:700 15px "Chakra"}
+.indice a{display:block;padding:4px 0;color:var(--nevoa);text-decoration:none}
+.indice a:hover,.indice a.aqui{color:var(--brasa)}
+.filtros{position:sticky;top:58px;z-index:10;background:var(--fundo);padding:14px 0;display:flex;flex-wrap:wrap;gap:8px}
+.filtros button{padding:9px 15px;border:0;background:var(--chapa);color:var(--gelo);font:600 15px "Chakra";cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--brasa);color:#160903}
+.no{padding-top:84px}
+.no>p{font-size:20px;margin-top:14px}
+.no .quando{font:600 17px "Chakra";color:var(--brasa);margin-top:10px}
+.versao{padding:52px 0 0}
+.versao h3{font-size:clamp(23px,2.5vw,33px)}
+.versao .data{color:var(--nevoa);font-size:16px;margin-top:5px}
+.versao.feita .data{color:var(--brasa)}
+.versao ul{list-style:none;padding:0;margin-top:20px}
+.versao li{position:relative;padding:11px 110px 11px 32px;border-top:1px solid var(--linha);color:var(--nevoa)}
+.versao li::before{content:"";position:absolute;left:3px;top:19px;width:12px;height:12px;border:2px solid #61717d}
+.versao li.ok::before{background:var(--brasa);border-color:var(--brasa)}
+.versao li span{position:absolute;right:0;top:13px;font-size:14px;color:var(--nevoa)}
+.versao .pronto{margin-top:18px;padding:16px 20px;background:var(--chapa);max-width:none}
+[hidden]{display:none!important}
+@media(max-width:960px){.corpo{grid-template-columns:minmax(0,1fr)}.indice{display:none}.filtros{top:50px}.radio{grid-template-columns:1fr}.versao li{padding-right:0}.versao li span{position:static;display:block}}
+
+/* ------------------------------------------------ a corda com os nós do jogo */
+.palco-lugar{padding-top:0;padding-bottom:clamp(60px,8vw,110px)}
+.palco{display:none}
+.palco.pronto{display:grid;grid-template-columns:minmax(190px,250px) minmax(260px,1fr) minmax(300px,430px);gap:clamp(16px,3vw,56px);align-items:center;margin-top:48px;min-height:680px}
+.palco canvas{grid-column:2;grid-row:1;width:100%;height:clamp(560px,82vh,820px);cursor:grab;touch-action:pan-y;-webkit-mask:linear-gradient(transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(transparent,#000 12%,#000 88%,transparent)}
+.palco canvas:active{cursor:grabbing}
+.palco .lista{grid-column:1;grid-row:1;display:grid;gap:4px}
+.palco .lista button{text-align:left;background:none;border:0;padding:13px 14px 13px 30px;color:var(--nevoa);cursor:pointer;position:relative;font:400 15px/1.35 "Plex"}
+.palco .lista button::before{content:"";position:absolute;left:6px;top:20px;width:11px;height:11px;border-radius:50%;background:var(--cor)}
+.palco .lista b{display:block;font:700 19px/1.25 "Chakra";color:var(--gelo)}
+.palco .lista button:hover{background:rgba(255,255,255,.05)}
+.palco .lista button[aria-pressed=true]{background:var(--chapa)}
+.palco .painel{grid-column:3;grid-row:1}
+.painel h3{font-size:clamp(28px,2.8vw,40px)}
+.painel .quando{color:var(--brasa);font:600 16px/1.4 "Chakra";margin:6px 0 12px}
+.painel .vs{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0 18px}
+.painel .vs button{padding:9px 13px;border:0;background:var(--chapa);color:var(--gelo);font:600 16px "Chakra";cursor:pointer}
+.painel .vs button[aria-pressed=true]{background:var(--brasa);color:#160903}
+.painel h4{font:700 21px/1.2 "Chakra"}
+.painel .data{font-size:15px;margin-top:3px}
+.painel ul{list-style:none;padding:0;margin:12px 0 18px}
+.painel li{position:relative;padding:4px 0 4px 24px;font-size:16px;line-height:1.4;color:var(--nevoa)}
+.painel li::before{content:"";position:absolute;left:2px;top:10px;width:10px;height:10px;border:2px solid #61717d}
+.painel li.ok::before{background:var(--brasa);border-color:var(--brasa)}
+@media(max-width:1080px){.palco.pronto{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.palco canvas{grid-column:1;grid-row:1}.palco .painel{grid-column:2;grid-row:1}.palco .lista{grid-column:1/-1;grid-row:2;grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.palco.pronto{grid-template-columns:minmax(0,1fr);gap:18px}.palco canvas,.palco .painel,.palco .lista{grid-column:1;grid-row:auto}.palco canvas{height:440px}.palco .lista{grid-template-columns:1fr 1fr;order:-1}.palco .lista span{display:none}.palco .painel{min-height:520px}}
+.palco.sem canvas{display:none}
+
+.aviso{background:var(--chapa);padding:16px 20px;margin-top:26px;max-width:62ch}
+.topo>p.aviso{width:min(620px,100%);max-width:none;margin-left:auto;font-size:17px;text-shadow:none;background:rgba(7,11,16,.78)}
+@media(max-width:900px){.topo>p.aviso{margin-left:0}}
+@media(max-width:560px){.barra{gap:12px}.barra nav{gap:14px}.barra .nome b{display:none}}
+@media(max-width:900px){.topo::before{background:linear-gradient(180deg,rgba(7,11,16,.55),rgba(7,11,16,.2) 22%,rgba(7,11,16,.72) 55%,var(--fundo))}}
+.palco .lista button{align-self:start}

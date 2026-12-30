@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everest Simulator · From Gorak Shep to the roof of the world</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23070b12'/%3E%3Cpath d='M4 26 13 9l4 7 3-4 8 14z' fill='%23f4f1ea'/%3E%3Cpath d='M13 9l2.6 4.6L13 17l-2.4-3.4z' fill='%23ff6b35'/%3E%3C/svg%3E">
+<meta name="description" content="First-person hiking and climbing simulator of Everest by the south route. 16.4 km of real terrain, from Gorak Shep to the summit. Free for Windows.">
+<meta property="og:title" content="Everest Simulator">
+<meta property="og:description" content="From Gorak Shep to the roof of the world. 16.4 km of real terrain, in first person.">
+<meta property="og:image" content="https://void3333.github.io/everest-simulator-game/fotos/r3/visao.webp">
+<link rel="alternate" hreflang="pt-BR" href="https://void3333.github.io/everest-simulator-game/index.html"><link rel="alternate" hreflang="en" href="https://void3333.github.io/everest-simulator-game/en.html">
+<link rel="stylesheet" href="site/estilo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="no" viewBox="0 0 76 76"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M38 2V14C38 26 56 24 56 36C56 47 40 47 38 38C36 29 20 29 20 40C20 52 38 50 38 62V74" stroke="#05080b" stroke-width="15"/><path d="M38 2V14C38 26 56 24 56 36C56 47 40 47 38 38C36 29 20 29 20 40C20 52 38 50 38 62V74" stroke="currentColor" stroke-width="9"/><path d="M38 2V14C38 26 56 24 56 36C56 47 40 47 38 38C36 29 20 29 20 40C20 52 38 50 38 62V74" stroke="rgba(0,0,0,.32)" stroke-width="9" stroke-dasharray="3 6"/><path d="M41 30C46 31 49 34 49 37" stroke="#05080b" stroke-width="4"/></g></symbol></svg>
+<header class="barra" id="barra"><a class="nome" href="#topo">EVEREST <b>SIMULATOR</b></a><nav><a href="#novo">What's new</a><a href="#rota">Map</a><a href="#juntos">Co-op</a><a class="sempre" href="roadmap.html">Roadmap</a><a class="sempre" href="index.html" hreflang="pt-BR" lang="pt-BR">Português</a><a class="baixa corte sempre" href="#baixar">Download</a></nav></header>
+<div class="alti" id="alti" aria-hidden="true"><div><b id="cota">5,160 m</b><span id="lugar">Gorak Shep</span></div></div>
+
+<section class="topo" id="topo">
+<img class="fundo" src="fotos/r3/visao.webp" alt="A climber on the final ridge, above a sea of clouds" fetchpriority="high">
+<canvas id="neve" aria-hidden="true"></canvas>
+<h1 style="line-height:0"><svg class="marca" viewBox="0 0 704 158" role="img" aria-label="Everest Simulator">
+      
+      <g fill="#fcfaf2">
+        <path class="letra" style="--i:0" d="M0 14H84L77 33H23V51H69L62 70H23V89H79L86 108H0Z"/>
+        <path class="letra" style="--i:1" d="M91 14H117L142 79 166 14H191L153 108H130Z"/>
+        <path class="letra" style="--i:2" d="M199 14H282L275 33H222V51H268L261 70H222V89H282V108H199Z"/>
+        <path class="letra" style="--i:3" fill-rule="evenodd" d="M298 108V14H359L382 36V62L365 78 387 108H358L334 74 339 62H353L360 55V41L352 33H321V108Z"/>
+        <path class="letra" style="--i:4" d="M399 14H482L475 33H422V51H468L461 70H422V89H482V108H399Z"/>
+        <path class="letra" style="--i:5" d="M497 108L505 89H558L564 83V76L557 70H518L498 52V32L517 14H586L578 33H526L520 39V45L527 51H567L587 69V90L568 108Z"/>
+        <path class="letra" style="--i:6" d="M599 14H704L697 34H662V108H639V34H592Z"/>
+      </g>
+      <path class="pico" fill="#ff773f" d="M125 14H158L142 56Z"/>
+      <g stroke="#fcfaf2" stroke-width="4" fill="none" stroke-linejoin="bevel">
+        <path class="risco" style="--c:1500" d="M207 130H191L187 134V139L191 142H203L207 145V150L203 154H187M226 128V156M247 156V129L258 147 269 129V156M289 128V149L294 154H304L309 149V128M330 128V154H347M363 156L374 129 385 156M366 148H382M396 130H420M408 130V156M441 130H453L458 135V149L453 154H441L436 149V135ZM478 156V130H494L498 134V140L494 144H478M489 144L499 156"/>
+      </g>
+      <path class="regua e" stroke="#fcfaf2" stroke-width="2" d="M0 142H160"/>
+      <path class="regua d" stroke="#fcfaf2" stroke-width="2" d="M528 142H704"/>
+    </svg></h1>
+<p>Climb the south route of Everest in first person, at true scale: 16.4 km and 3,689 m of ascent, from the last village to the summit.</p>
+<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe">Download for Windows<small>Version 1.5.0, free, in Portuguese</small></a><a class="botao fino corte" href="roadmap.html">See the road to 2028<small>Steam, co-op and 20-player servers</small></a></div>
+<p class="aviso">The game is currently in Portuguese only. <b>It will be available in English before the final release.</b> The goal is full English text and subtitles in March 2027.</p>
+</section>
+
+<section id="novo">
+<div class="radio">
+<div>
+<h2>The mountain speaks</h2>
+<p class="abre">In version 1.5.0 the radio obeys the terrain. A ridge in the way cuts the conversation, a storm fills the voice with static, and the subtitle loses the same words.</p>
+<p style="margin-top:16px">Try the sliders. The math is the same as in the game, minus the cold, which drains the battery. The lines are translated here.</p>
+</div>
+<div class="caixa corte">
+<p class="fala" aria-live="off"><span class="quem" id="quem"></span><span id="dito"></span></p>
+<svg class="onda" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path id="fio" fill="none" stroke="#ff773f" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+<label for="longe"><span>Distance</span><output id="o1"></output></label><input type="range" id="longe" min="0" max="16" step=".5" value="6">
+<label for="morro"><span>Ridge in the way</span><output id="o2"></output></label><input type="range" id="morro" min="0" max="150" step="5" value="25">
+<label for="neva"><span>Storm</span><output id="o3"></output></label><input type="range" id="neva" min="0" max="100" step="5" value="10">
+<div class="acoes" style="margin-top:22px"><button class="botao fino corte" id="outra" style="border:0;cursor:pointer">Hear another team</button></div>
+</div>
+</div>
+<div class="tira">
+<div><h3>Dawa thinks</h3><p>Your climbing partner watches your cold, your water, the hour and the incoming weather, and raises the most serious thing first. She remembers what she already told you. <span class="tecla">U</span> asks what she thinks.</p></div>
+<div><h3>She will not leave the route</h3><p>If you insist on leaving, she tells you why she stays. <span class="tecla">Y</span> goes on without her, and you meet again wherever she really is.</p></div>
+<div><h3>Three working expeditions</h3><p>Aurora, Cardeal and Vento Sul climb, wait, turn around and come down in the same weather as you. The radio only reports what happened.</p></div>
+<div><h3>417 new lines</h3><p>Six synthetic voices, made with ElevenLabs from lines written for the game, in Brazilian Portuguese. Every playthrough builds a different season.</p></div>
+</div>
+</section>
+
+<section class="larga"><img loading="lazy" src="fotos/v1.5.0/lanternas.webp" alt="Through binoculars before dawn: the line of headlamps of an expedition at the foot of the Khumbu Icefall"><div><h2>Those lights are people</h2><p class="abre">Before dawn at Base Camp, find the Khumbu Icefall with your binoculars. Each expedition moves as a tight line of headlamps, right where the radio says the team is.</p></div></section>
+
+<section id="jogo">
+<h2>Walking is the game</h2>
+<p class="abre">The ground changes your stride, your body pays for every meter, and the summit is only halfway.</p>
+<div class="tira">
+<div><h3>Ground that answers</h3><p>Mud, loose scree, deep powder and blue ice grip, sink and slide, each in its own way.</p></div>
+<div><h3>A body with limits</h3><p>Water, food, breath, warmth and sleep. Waiting, pushing on and descending each cost something different.</p></div>
+<div><h3>Somewhere to return to</h3><p>Pitch your tent, melt snow on the stove, brew tea. Where the tent will not fit, dig a snow cave.</p></div>
+<div><h3>The mountain remembers</h3><p>The ground packs down where you walk. Your flags and cairns are still there next session.</p></div>
+<div><h3>No invisible walls</h3><p>On foot you go wherever you like, all the way to the edge of the map. The game tells you when you leave the route.</p></div>
+<div><h3>A proper guidebook</h3><p>More than eighty in-game pages, from your first step to the history of every place on the route.</p></div>
+</div>
+</section>
+
+<section id="rota">
+<h2>The whole route, right here</h2>
+<p class="abre">Real terrain of the expedition area. Drag, zoom with the buttons and tap a point to read the story of the place.</p>
+<div class="mapa corte" id="mapa"><div class="folha" id="folha"><img id="carta" src="site/mapa.webp" alt="Relief map from Gorak Shep to the summit of Everest" draggable="false"><svg id="tinta"></svg></div><div class="zoom"><button id="mais" aria-label="Zoom in">+</button><button id="menos" aria-label="Zoom out">−</button><button id="tudo" aria-label="See everything">◻</button></div><div class="ficha" id="ficha" hidden></div></div>
+<svg class="perfil" id="perfil" viewBox="0 0 1000 250" role="img" aria-label="Elevation profile of the route"></svg>
+</section>
+
+<section id="juntos" class="juntos">
+<h2>First two.<br>Then twenty.</h2>
+<p class="abre">Today the game is single-player. The goal is to open co-op in June 2027, with the two of you tied into the same rope, and servers for up to twenty climbers in March 2028.</p>
+<table><!-- tabela --><thead><tr><th></th><th>Two to four</th><th>Up to twenty</th></tr></thead><tbody><tr><th>Who hosts</th><td data-n="Two to four">One of the players, with no server to pay for</td><td data-n="Up to twenty">A headless server, official or your own</td></tr><tr><th>Time</th><td data-n="Two to four">Moves ahead when everyone agrees</td><td data-n="Up to twenty">Runs the same for all; leave and you rest at camp</td></tr><tr><th>Mountain</th><td data-n="Two to four">Your own expedition's</td><td data-n="Up to twenty">Persistent, in eight-week seasons</td></tr><tr><th>Rope</th><td data-n="Two to four">Everyone can tie in together</td><td data-n="Up to twenty">Rope teams of up to five</td></tr><tr><th>Voice</th><td data-n="Two to four">Through the air up close, by radio far away</td><td data-n="Up to twenty">The same, with channels</td></tr><tr><th>Joining</th><td data-n="Two to four">Invite or code</td><td data-n="Up to twenty">Alone or as a group, from the list</td></tr><tr><th>Leaving midway</th><td data-n="Two to four">Your body takes shelter and waits</td><td data-n="Up to twenty">Your body goes to the nearest camp</td></tr><tr><th>Troublemakers</th><td data-n="Two to four">The session host decides</td><td data-n="Up to twenty">Block, report, password and moderation</td></tr></tbody><!-- /tabela --></table>
+</section>
+
+<section id="roteiro">
+<h2>Six knots to the top</h2>
+<p class="abre">Each stage is a knot on the same rope, the very knots you tie inside the game. Spin it, move down the rope and open the versions. The goals are Steam early access in October 2027 and the full release in October 2028.</p>
+<div class="palco" id="palco"></div>
+<ol class="nos" id="nos"><!-- nos --><li class="aqui"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Figure Eight</h3><time>December 2026 to February 2027. We are here.</time></div><p><b>Living on the mountain.</b> The knot that ties you in. Before inviting anyone, the mountain has to convince one person. <a href="roadmap.html#no1">See all 3 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Clove Hitch</h3><time>March to May 2027</time></div><p><b>Image and solid ground.</b> The anchor knot. The image takes its leap, the game speaks English and the store page opens. <a href="roadmap.html#no2">See all 3 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Double Fisherman's</h3><time>June to September 2027</time></div><p><b>Two on the rope.</b> The knot that joins two ropes. This is where the game finds its reason to be talked about. <a href="roadmap.html#no3">See all 4 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Prusik</h3><time>October 2027 to January 2028</time></div><p><b>The full expedition.</b> The knot that climbs the rope and grips when it is loaded. The game enters early access and starts growing with its players. <a href="roadmap.html#no4">See all 4 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Alpine Butterfly</h3><time>February to August 2028</time></div><p><b>Twenty on the mountain.</b> The mid-rope knot, the one that clips many people into one line. Solo, in pairs or in rope teams, on the same Everest. <a href="roadmap.html#no5">See all 6 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Bowline</h3><time>September to December 2028</time></div><p><b>The arrival.</b> The knot that does not slip. Everything the game promised, whole, in one place. <a href="roadmap.html#no6">See all 3 versions</a></p></li><!-- /nos --></ol>
+<div class="acoes"><a class="botao corte" href="roadmap.html">Open the full roadmap<small>Month by month, with what is left in each version</small></a></div>
+</section>
+
+<section id="fotos">
+<h2>Taken inside the game</h2>
+<div class="fotos"><figure class="g"><img loading="lazy" src="fotos/v1.4.1/cwm.webp" alt="The Western Cwm by day"><figcaption>The Western Cwm by day</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/marcas.webp" alt="Flag and cairn on the moraine"><figcaption>Flag and cairn on the moraine</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.1/dentro.webp" alt="Inside the tent"><figcaption>Inside the tent</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/barraca-noite.webp" alt="Your tent, lit up on the snow"><figcaption>Your tent, lit up on the snow</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/colo.webp" alt="The South Col"><figcaption>The South Col</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.3.0/gelo.webp" alt="Blue ice on a slope"><figcaption>Blue ice on a slope</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/raio.webp" alt="Distant lightning on a stormy afternoon"><figcaption>Distant lightning on a stormy afternoon</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/r2/horizonte.webp" alt="Sun over the sea of clouds"><figcaption>Sun over the sea of clouds</figcaption></figure></div>
+</section>
+
+<section id="jogar">
+<h2>Controls</h2>
+<div class="teclas"><div><span>Walk and look</span><span><span class="tecla">W</span><span class="tecla">A</span><span class="tecla">S</span><span class="tecla">D</span> mouse</span></div><div><span>Walking pace</span><span> mouse wheel</span></div><div><span>Hurry, crouch</span><span><span class="tecla">Shift</span><span class="tecla">Ctrl</span></span></div><div><span>Auto-walk</span><span><span class="tecla">T</span></span></div><div><span>Talk to Dawa or Base Camp</span><span><span class="tecla">U</span></span></div><div><span>Go on without Dawa</span><span><span class="tecla">Y</span></span></div><div><span>Switch who leads</span><span><span class="tecla">L</span></span></div><div><span>Drink, eat, oxygen, jacket</span><span><span class="tecla">1</span><span class="tecla">2</span><span class="tecla">3</span><span class="tecla">4</span></span></div><div><span>Skip ahead in time</span><span><span class="tecla">5</span></span></div><div><span>Tent, dig a snow cave</span><span><span class="tecla">7</span><span class="tecla">8</span></span></div><div><span>Flag, cairn</span><span><span class="tecla">9</span><span class="tecla">0</span></span></div><div><span>Enter and leave, rest</span><span><span class="tecla">E</span><span class="tecla">R</span></span></div><div><span>Headlamp, warm your hands</span><span><span class="tecla">F</span><span class="tecla">G</span></span></div><div><span>Map, binoculars</span><span><span class="tecla">M</span><span class="tecla">B</span></span></div><div><span>Journal, GPS, watch</span><span><span class="tecla">J</span><span class="tecla">N</span><span class="tecla">Tab</span></span></div><div><span>Third person, photo</span><span><span class="tecla">V</span><span class="tecla">P</span></span></div><div><span>All controls</span><span><span class="tecla">F1</span></span></div></div>
+</section>
+
+<section class="baixar" id="baixar">
+<h2>Climb today</h2>
+<p class="abre">Free, for 64-bit Windows. The installer creates the shortcuts and keeps your saves outside the game folder.</p>
+<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe">Download the installer<small>Everest Simulator 1.5.0</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows.exe">Portable version<small>One file, no install</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases">Earlier versions<small>With notes, in Portuguese</small></a></div>
+<p class="nota">Requires a Vulkan graphics card. Measured only on an RTX 2060. The game, installer and menus are in Portuguese for now. An English version is coming before the final release.</p>
+</section>
+
+<footer><span>Everest Simulator, made with Godot 4.8. Open terrain data: Copernicus GLO-30 and OpenStreetMap.</span><span>Voices and some of the models were made with artificial intelligence. Chakra Petch and IBM Plex Sans typefaces, under the SIL Open Font License 1.1.</span><span><a href="CREDITOS.txt">Credits (Portuguese)</a> · <a href="https://github.com/void3333/everest-simulator-game">GitHub</a></span></footer>
+
+<script>
+const $=i=>document.getElementById(i);
+// barra e altímetro
+let marcos=[['Gorak Shep',5160],['Summit of Everest',8849]];
+const rola=()=>{const r=document.documentElement,u=Math.min(1,Math.max(0,scrollY/(r.scrollHeight-innerHeight))),a=5160+u*3688.86;
+$('barra').classList.toggle('rolou',scrollY>40);$('alti').classList.toggle('vivo',scrollY>innerHeight*.5);$('alti').style.setProperty('--sobe',u);
+$('cota').textContent=Math.round(a).toLocaleString('en-US')+' m';let l=marcos[0][0];for(const m of marcos)if(a>=m[1]-1)l=m[0];$('lugar').textContent=l};
+addEventListener('scroll',rola,{passive:true});rola();
+// neve soprada de lado
+(()=>{const c=document.getElementById('neve');if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const x=c.getContext('2d');let w,h,f=[];
+const mede=()=>{w=c.width=c.clientWidth;h=c.height=c.clientHeight;f=Array.from({length:Math.round(w/9)},()=>({x:Math.random()*w,y:Math.random()*h,r:.4+Math.random()*1.5,v:.5+Math.random()*1.6}))};
+mede();addEventListener('resize',mede);
+(function quadro(){if(scrollY<innerHeight){x.clearRect(0,0,w,h);x.fillStyle='rgba(255,255,255,.75)';for(const p of f){p.x+=p.v*2.2;p.y+=p.v*.55+Math.sin(p.x*.01)*.3;if(p.x>w+5){p.x=-5;p.y=Math.random()*h}if(p.y>h+5)p.y=-5;x.globalAlpha=.25+p.r*.3;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}}requestAnimationFrame(quadro)})()})();
+
+// o rádio, com a mesma conta de game/radio.gd
+(()=>{
+const FALAS=[['Aurora','Base, Aurora. We turned around. Everyone is in one piece, and we turned around.'],['Cardeal','Base, Cardeal. We made it to Camp 3. The face is solid ice.'],['Vento Sul','Base, Vento Sul. It is all closed in. We are going to play cards and wait.'],['Base Camp','Copy. One p.m. is your turnaround time. Promise me.'],['Aurora','Base, Aurora. Ten p.m. We are leaving the South Col.']];
+let n=0,q=1;
+const sorteio=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
+const fura=()=>{const t=FALAS[n][1];if(q<.22)return null;if(q>=.72)return t;
+const r=sorteio(91+n*37),e=(a,b)=>a+(b-a)*r(),ruim=Math.min(1,(.72-q)/.5),f=[];let u=e(.1,.3);
+while(u<.97){const d=e(.03,.05+.13*ruim);f.push([u,u+d]);u+=d+e(.12,.46-.24*ruim)}
+let c=0;const s=[];for(const p of t.split(' ')){const m=(c+p.length/2)/t.length;c+=p.length+1;if(f.some(x=>m>=x[0]&&m<=x[1])){if(s[s.length-1]!=='…')s.push('…')}else s.push(p)}return s.join(' ')};
+const conta=()=>{const d=+$('longe').value,h=+$('morro').value,w=+$('neva').value/100;
+q=Math.max(h>0?.03:0,Math.exp(-h/75))/(1+(d/11)**2)*(1-.45*w);
+$('o1').textContent=d.toLocaleString('en-US')+' km';$('o2').textContent=h?h+' m above the line':'none';$('o3').textContent=Math.round(w*100)+'%';
+const t=fura();$('quem').textContent=FALAS[n][0]+', signal '+Math.round(q*100)+'%';$('dito').innerHTML=t===null?'<i>Only static.</i>':t.replace(/…/g,'<i>…</i>')};
+['longe','morro','neva'].forEach(i=>$(i).oninput=conta);$('outra').onclick=()=>{n=(n+1)%FALAS.length;conta()};conta();
+const parado=matchMedia('(prefers-reduced-motion:reduce)').matches;let t=0,visivel=false;
+const risca=()=>{let p='';for(let x=0;x<=600;x+=4){const v=Math.sin(x*.045+t)*Math.sin(x*.011-t*.6)*30*q,c=(Math.random()-.5)*46*(1-q);p+=(x?'L':'M')+x+' '+(35+v+c).toFixed(1)}$('fio').setAttribute('d',p);t+=.12;if(visivel&&!parado)setTimeout(()=>requestAnimationFrame(risca),45)};
+risca();new IntersectionObserver(e=>{const a=visivel;visivel=e[0].isIntersecting;if(visivel&&!a)risca()}).observe($('fio').parentNode)})();
+// mapa e perfil
+fetch('site/dados.en.json').then(r=>r.json()).then(d=>{marcos=d.marcos.map(m=>[m.nome.split(' · ')[0],m.alt]);rola();
+  const caixa=document.getElementById('mapa'),folha=document.getElementById('folha'),tinta=document.getElementById('tinta'),ficha=document.getElementById('ficha'),carta=document.getElementById('carta');
+  carta.width=d.w;carta.height=d.h;tinta.setAttribute('viewBox',`0 0 ${d.w} ${d.h}`);tinta.setAttribute('width',d.w);tinta.setAttribute('height',d.h);
+  const fio=d.rota.map(p=>p.join(',')).join(' ');
+  tinta.innerHTML=`<polyline class="trilha sombra" points="${fio}"/><polyline class="trilha" points="${fio}"/>`+d.marcos.map((m,i)=>`<g class="pino" data-i="${i}" transform="translate(${m.p[0]},${m.p[1]})"><circle r="7"/><text x="12" y="4">${m.nome.split(' · ')[0]}</text></g>`).join('');
+  let k=1,tx=0,ty=0,vivo=-1;
+  const minimo=()=>Math.max(caixa.clientWidth/d.w,caixa.clientHeight/d.h);
+  const poe=()=>{k=Math.min(Math.max(k,minimo()),6);tx=Math.min(0,Math.max(tx,caixa.clientWidth-d.w*k));ty=Math.min(0,Math.max(ty,caixa.clientHeight-d.h*k));folha.style.transform=`translate(${tx}px,${ty}px) scale(${k})`;
+    tinta.querySelectorAll('.pino').forEach(g=>{const m=d.marcos[g.dataset.i];g.setAttribute('transform',`translate(${m.p[0]},${m.p[1]}) scale(${1/k})`);g.querySelector('text').style.display=(k>1.5||[0,1,5,10,14].includes(+g.dataset.i)||+g.dataset.i===vivo)?'':'none'})};
+  const aproxima=(f,cx,cy)=>{const a=k;k=Math.min(Math.max(k*f,minimo()),6);tx=cx-(cx-tx)*k/a;ty=cy-(cy-ty)*k/a;poe()};
+  const centra=(i,zoom)=>{const m=d.marcos[i];if(zoom)k=Math.max(k,zoom);tx=caixa.clientWidth*.62-m.p[0]*k;ty=caixa.clientHeight*.5-m.p[1]*k;folha.style.transition='transform .7s cubic-bezier(.16,1,.3,1)';poe();setTimeout(()=>folha.style.transition='',720)};
+  const abre=i=>{vivo=i;const m=d.marcos[i];tinta.querySelectorAll('.pino').forEach(g=>g.classList.toggle('vivo',+g.dataset.i===i));document.querySelectorAll('#perfil .p').forEach(c=>c.classList.toggle('vivo',+c.dataset.i===i));
+    ficha.hidden=false;ficha.innerHTML=`<h3>${m.nome}</h3><p class="cota">${m.alt.toLocaleString('en-US')} m · km ${m.km} of the route</p>${m.texto.map(t=>`<p>${t}</p>`).join('')}<div class="passa"><button data-v="${(i+14)%15}">← Previous</button><button data-v="${(i+1)%15}">Next →</button><button data-v="-1">Close</button></div>`;centra(i,1.6)};
+  ficha.addEventListener('click',e=>{const v=e.target.dataset.v;if(v===undefined)return;if(+v<0){ficha.hidden=true;vivo=-1;poe()}else abre(+v)});
+  ficha.addEventListener('pointerdown',e=>e.stopPropagation());ficha.addEventListener('wheel',e=>e.stopPropagation());
+  let pega=null,andou=0;
+  caixa.addEventListener('pointerdown',e=>{if(e.target.closest('.zoom'))return;pega={x:e.clientX-tx,y:e.clientY-ty};andou=0;caixa.setPointerCapture(e.pointerId);caixa.classList.add('pega')});
+  caixa.addEventListener('pointermove',e=>{if(!pega)return;andou+=Math.abs(e.movementX)+Math.abs(e.movementY);tx=e.clientX-pega.x;ty=e.clientY-pega.y;poe()});
+  caixa.addEventListener('pointerup',e=>{caixa.classList.remove('pega');const era=pega;pega=null;if(era&&andou<6){const alvo=document.elementFromPoint(e.clientX,e.clientY);const g=alvo&&alvo.closest('.pino');if(g)abre(+g.dataset.i)}});
+  caixa.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();const r=caixa.getBoundingClientRect();aproxima(e.deltaY<0?1.2:1/1.2,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+  document.getElementById('mais').onclick=()=>aproxima(1.4,caixa.clientWidth/2,caixa.clientHeight/2);
+  document.getElementById('menos').onclick=()=>aproxima(1/1.4,caixa.clientWidth/2,caixa.clientHeight/2);
+  const inteiro=()=>{k=minimo();const m=d.rota[Math.floor(d.rota.length/2)];tx=caixa.clientWidth/2-m[0]*k;ty=caixa.clientHeight/2-m[1]*k;poe()};
+  document.getElementById('tudo').onclick=inteiro;addEventListener('resize',poe);inteiro();
+  // perfil de altitude
+  const P=document.getElementById('perfil'),km=d.perfil[d.perfil.length-1][0],X=v=>40+v/km*940,Y=a=>220-(a-5000)/4000*200;
+  const linha=d.perfil.map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ');
+  P.innerHTML=`<defs><linearGradient id="sobe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff773f" stop-opacity=".45"/><stop offset="1" stop-color="#ff773f" stop-opacity="0"/></linearGradient></defs>`+[5000,6000,7000,8000,9000].map(a=>`<line x1="40" x2="980" y1="${Y(a)}" y2="${Y(a)}" stroke="#22303b"/><text x="0" y="${Y(a)+3}">${a.toLocaleString('en-US')}</text>`).join('')+[0,4,8,12,16].map(v=>`<text x="${X(v)}" y="240" text-anchor="middle">${v} km</text>`).join('')+`<polygon class="area" points="40,220 ${linha} 980,220"/><polyline class="fio" points="${linha}"/>`+d.marcos.map((m,i)=>`<circle class="p" data-i="${i}" cx="${X(m.km)}" cy="${Y(m.alt)}" r="4.5"><title>${m.nome} · ${m.alt.toLocaleString('en-US')} m</title></circle>`).join('');
+  P.addEventListener('click',e=>{if(e.target.dataset.i!==undefined){abre(+e.target.dataset.i);caixa.scrollIntoView({behavior:'smooth',block:'center'})}});
+});
+</script>
+<script src="site/nos.js"></script>
+</body>
+</html>
