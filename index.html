@@ -39,16 +39,27 @@
       <path class="regua d" stroke="#fcfaf2" stroke-width="2" d="M528 142H704"/>
     </svg></h1>
 <p>Suba a rota sul do Everest em primeira pessoa, em tamanho real: 16,4 km e 3.689 m de subida, da última aldeia ao cume.</p>
-<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe">Baixar para Windows<small>Versão 1.5.0, grátis</small></a><a class="botao fino corte" href="roteiro.html">Ver o caminho até 2028<small>Steam, cooperação e servidores de 20</small></a></div>
+<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows-Instalador.exe">Baixar para Windows<small>Versão 1.5.1, grátis</small></a><a class="botao fino corte" href="roteiro.html">Ver o caminho até 2028<small>Steam, cooperação e servidores de 20</small></a></div>
 
 </section>
 
-<section id="novo">
+<section class="larga" id="novo"><img loading="lazy" src="fotos/v1.5.1/camera.webp" alt="De noite, na nevasca, alguém com lanterna de cabeça chega pela crista; em primeiro plano, uma câmera caída na neve"><div><h2>Alguém achou esta câmera</h2><p class="abre">Na versão 1.5.1 o menu é um lugar: uma crista, noite de nevasca e uma câmera que ainda pisca na neve. Começar é ver uma lanterna surgir ao longe, varrer a neve e vir buscá-la. O que você joga é o que está gravado nela.</p></div></section>
+
+<section>
+<div class="tira">
+<div><h3>Você assume sem esperar</h3><p>Quem achou a câmera a prende no capacete, e o controle já é seu. A conversa continua enquanto vocês andam.</p></div>
+<div><h3>Três partidas</h3><p>Três expedições guardadas, cada uma com o seu caminho. A que você já tinha é a primeira.</p></div>
+<div><h3>A noite pode assustar</h3><p>De vez em quando o vento morre, a neblina sobe e a lanterna fraqueja. Alguma coisa range atrás de você.</p></div>
+<div><h3>Um final para a montanha</h3><p>Fotos, frases e histórias reais de quem passou por ali, do cume até os créditos.</p></div>
+</div>
+</section>
+
+<section id="voz">
 <div class="radio">
 <div>
 <h2>A montanha fala</h2>
-<p class="abre">Na versão 1.5.0 o rádio obedece ao relevo. Um morro no meio do caminho corta a conversa, a tempestade enche a voz de estática, e a legenda perde as mesmas palavras.</p>
-<p style="margin-top:16px">Mexa nos controles ao lado. A conta é a mesma do jogo, sem o frio, que gasta a bateria.</p>
+<p class="abre">O rádio obedece ao relevo. Um morro no meio do caminho corta a conversa, a tempestade enche a voz de estática, e a legenda perde as mesmas palavras.</p>
+<p style="margin-top:16px">Aperte Ouvir e mexa nos controles. A conta é a mesma do jogo, sem o frio, que gasta a bateria.</p>
 </div>
 <div class="caixa corte">
 <p class="fala" aria-live="off"><span class="quem" id="quem"></span><span id="dito"></span></p>
@@ -56,7 +67,8 @@
 <label for="longe"><span>Distância</span><output id="o1"></output></label><input type="range" id="longe" min="0" max="16" step=".5" value="6">
 <label for="morro"><span>Morro no caminho</span><output id="o2"></output></label><input type="range" id="morro" min="0" max="150" step="5" value="25">
 <label for="neva"><span>Tempestade</span><output id="o3"></output></label><input type="range" id="neva" min="0" max="100" step="5" value="10">
-<div class="acoes" style="margin-top:22px"><button class="botao fino corte" id="outra" style="border:0;cursor:pointer">Ouvir outra equipe</button></div>
+<label for="volume"><span>Volume do som</span><output id="o4"></output></label><input type="range" id="volume" min="0" max="100" step="5" value="60">
+<div class="acoes" style="margin-top:22px"><button class="botao corte" id="ouvir" style="border:0;cursor:pointer">Ouvir</button><button class="botao fino corte" id="outra" style="border:0;cursor:pointer">Ouvir outra equipe</button></div>
 </div>
 </div>
 <div class="tira">
@@ -99,13 +111,13 @@
 <h2>Seis nós até a chegada</h2>
 <p class="abre">Cada etapa é um nó na mesma corda, com os nós que você dá dentro do jogo. Gire, desça pela corda e abra as versões. O acesso antecipado na Steam é a meta de outubro de 2027, e a versão completa, a de outubro de 2028.</p>
 <div class="palco" id="palco"></div>
-<ol class="nos" id="nos"><!-- nos --><li class="aqui"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Nó Oito</h3><time>dezembro de 2026 a fevereiro de 2027. Estamos aqui.</time></div><p><b>Viver na montanha.</b> O nó que prende você à corda. Antes de chamar alguém, a montanha de uma pessoa precisa convencer. <a href="roteiro.html#no1">Ver as 3 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Volta do Fiel</h3><time>março a maio de 2027</time></div><p><b>Imagem e chão firme.</b> O nó da ancoragem. A imagem dá o salto, o jogo fala inglês e a página da loja abre. <a href="roteiro.html#no2">Ver as 3 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Pescador Duplo</h3><time>junho a setembro de 2027</time></div><p><b>Dois na corda.</b> O nó que une duas cordas. É aqui que o jogo encontra o motivo para ser contado a alguém. <a href="roteiro.html#no3">Ver as 4 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Prusik</h3><time>outubro de 2027 a janeiro de 2028</time></div><p><b>A expedição inteira.</b> O nó que sobe a corda e segura quando ela puxa. O jogo abre em acesso antecipado e passa a crescer com quem joga. <a href="roteiro.html#no4">Ver as 4 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Borboleta Alpina</h3><time>fevereiro a agosto de 2028</time></div><p><b>Vinte na montanha.</b> O nó do meio da corda, o que deixa muita gente presa na mesma linha. Sozinhos, em dupla ou em cordadas, no mesmo Everest. <a href="roteiro.html#no5">Ver as 6 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Lais de Guia</h3><time>setembro a dezembro de 2028</time></div><p><b>A chegada.</b> O nó que não corre. Tudo que o jogo prometeu, inteiro, no mesmo lugar. <a href="roteiro.html#no6">Ver as 3 versões</a></p></li><!-- /nos --></ol>
+<ol class="nos" id="nos"><!-- nos --><li class="aqui"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Nó Oito</h3><time>dezembro de 2026 a fevereiro de 2027. Estamos aqui.</time></div><p><b>Viver na montanha.</b> O nó que prende você à corda. Antes de chamar alguém, a montanha de uma pessoa precisa convencer. <a href="roteiro.html#no1">Ver as 4 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Volta do Fiel</h3><time>março a maio de 2027</time></div><p><b>Imagem e chão firme.</b> O nó da ancoragem. A imagem dá o salto, o jogo fala inglês e a página da loja abre. <a href="roteiro.html#no2">Ver as 3 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Pescador Duplo</h3><time>junho a setembro de 2027</time></div><p><b>Dois na corda.</b> O nó que une duas cordas. É aqui que o jogo encontra o motivo para ser contado a alguém. <a href="roteiro.html#no3">Ver as 4 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Prusik</h3><time>outubro de 2027 a janeiro de 2028</time></div><p><b>A expedição inteira.</b> O nó que sobe a corda e segura quando ela puxa. O jogo abre em acesso antecipado e passa a crescer com quem joga. <a href="roteiro.html#no4">Ver as 4 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Borboleta Alpina</h3><time>fevereiro a agosto de 2028</time></div><p><b>Vinte na montanha.</b> O nó do meio da corda, o que deixa muita gente presa na mesma linha. Sozinhos, em dupla ou em cordadas, no mesmo Everest. <a href="roteiro.html#no5">Ver as 6 versões</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Lais de Guia</h3><time>setembro a dezembro de 2028</time></div><p><b>A chegada.</b> O nó que não corre. Tudo que o jogo prometeu, inteiro, no mesmo lugar. <a href="roteiro.html#no6">Ver as 3 versões</a></p></li><!-- /nos --></ol>
 <div class="acoes"><a class="botao corte" href="roteiro.html">Abrir o roteiro completo<small>Mês a mês, com o que falta em cada versão</small></a></div>
 </section>
 
 <section id="fotos">
 <h2>Tiradas dentro do jogo</h2>
-<div class="fotos"><figure class="g"><img loading="lazy" src="fotos/v1.4.1/cwm.webp" alt="O Western Cwm de dia"><figcaption>O Western Cwm de dia</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/marcas.webp" alt="Bandeirinha e marco de pedras na morena"><figcaption>Bandeirinha e marco de pedras na morena</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.1/dentro.webp" alt="Dentro da barraca"><figcaption>Dentro da barraca</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/barraca-noite.webp" alt="A sua barraca acesa na neve"><figcaption>A sua barraca acesa na neve</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/colo.webp" alt="O Colo Sul"><figcaption>O Colo Sul</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.3.0/gelo.webp" alt="Gelo azul em ladeira"><figcaption>Gelo azul em ladeira</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/raio.webp" alt="Relâmpago ao longe, em tarde de aguaceiro"><figcaption>Relâmpago ao longe, em tarde de aguaceiro</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/r2/horizonte.webp" alt="Sol sobre o mar de nuvens"><figcaption>Sol sobre o mar de nuvens</figcaption></figure></div>
+<div class="fotos"><figure class="g"><img loading="lazy" src="fotos/v1.5.1/serra.webp" alt="Cristas novas acima de Gorak Shep"><figcaption>Cristas novas acima de Gorak Shep</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.5.1/crista.webp" alt="A crista acima do Campo 3"><figcaption>A crista acima do Campo 3</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/cwm.webp" alt="O Western Cwm de dia"><figcaption>O Western Cwm de dia</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/marcas.webp" alt="Bandeirinha e marco de pedras na morena"><figcaption>Bandeirinha e marco de pedras na morena</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.1/dentro.webp" alt="Dentro da barraca"><figcaption>Dentro da barraca</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/barraca-noite.webp" alt="A sua barraca acesa na neve"><figcaption>A sua barraca acesa na neve</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/colo.webp" alt="O Colo Sul"><figcaption>O Colo Sul</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.3.0/gelo.webp" alt="Gelo azul em ladeira"><figcaption>Gelo azul em ladeira</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/raio.webp" alt="Relâmpago ao longe, em tarde de aguaceiro"><figcaption>Relâmpago ao longe, em tarde de aguaceiro</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/r2/horizonte.webp" alt="Sol sobre o mar de nuvens"><figcaption>Sol sobre o mar de nuvens</figcaption></figure></div>
 </section>
 
 <section id="jogar">
@@ -116,12 +128,13 @@
 <section class="baixar" id="baixar">
 <h2>Suba hoje</h2>
 <p class="abre">Grátis, para Windows 64 bits. O instalador cria os atalhos e guarda os seus saves fora da pasta do jogo.</p>
-<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe">Baixar o instalador<small>Everest Simulator 1.5.0</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows.exe">Versão portátil<small>Um arquivo, sem instalar</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases">Versões anteriores<small>E as notas de cada uma</small></a></div>
+<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows-Instalador.exe">Baixar o instalador<small>Everest Simulator 1.5.1</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows.exe">Versão portátil<small>Um arquivo, sem instalar</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases">Versões anteriores<small>E as notas de cada uma</small></a></div>
 <p class="nota">Precisa de placa de vídeo com Vulkan. Medido só numa RTX 2060. O jogo está em português e terá versão em inglês antes do lançamento final.</p>
 </section>
 
 <footer><span>Everest Simulator, feito em Godot 4.8. Relevo de dados abertos: Copernicus GLO-30 e OpenStreetMap.</span><span>Vozes e parte dos modelos foram feitas com inteligência artificial. Letras Chakra Petch e IBM Plex Sans, sob a SIL Open Font License 1.1.</span><span><a href="CREDITOS.txt">Créditos</a> · <a href="https://github.com/void3333/everest-simulator-game">GitHub</a></span></footer>
 
+<script src="site/radio.js"></script>
 <script>
 const $=i=>document.getElementById(i);
 // barra e altímetro
@@ -141,15 +154,25 @@ mede();addEventListener('resize',mede);
 const FALAS=[['Aurora','Base, Aurora. A gente virou. Tá todo mundo inteiro, e a gente virou.'],['Cardeal','Base, Cardeal. Chegamos no Campo 3. A parede tá puro gelo.'],['Vento Sul','Base, Vento Sul. Fechou tudo. A gente vai jogar baralho e esperar.'],['Acampamento Base','Copiado. Uma da tarde é o limite. Me prometam.'],['Aurora','Base, Aurora. Dez da noite. Estamos saindo do Colo Sul.']];
 let n=0,q=1;
 const sorteio=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
-const fura=()=>{const t=FALAS[n][1];if(q<.22)return null;if(q>=.72)return t;
+const buracos=()=>{if(q<.22)return null;if(q>=.72)return [];
 const r=sorteio(91+n*37),e=(a,b)=>a+(b-a)*r(),ruim=Math.min(1,(.72-q)/.5),f=[];let u=e(.1,.3);
-while(u<.97){const d=e(.03,.05+.13*ruim);f.push([u,u+d]);u+=d+e(.12,.46-.24*ruim)}
+while(u<.97){const d=e(.03,.05+.13*ruim);f.push([u,u+d]);u+=d+e(.12,.46-.24*ruim)}return f};
+let furos=[];
+const fura=()=>{const t=FALAS[n][1],f=furos;if(!f)return null;if(!f.length)return t;
 let c=0;const s=[];for(const p of t.split(' ')){const m=(c+p.length/2)/t.length;c+=p.length+1;if(f.some(x=>m>=x[0]&&m<=x[1])){if(s[s.length-1]!=='…')s.push('…')}else s.push(p)}return s.join(' ')};
 const conta=()=>{const d=+$('longe').value,h=+$('morro').value,w=+$('neva').value/100;
 q=Math.max(h>0?.03:0,Math.exp(-h/75))/(1+(d/11)**2)*(1-.45*w);
 $('o1').textContent=d.toLocaleString('pt-BR')+' km';$('o2').textContent=h?h+' m acima da linha':'nenhum';$('o3').textContent=Math.round(w*100)+'%';
-const t=fura();$('quem').textContent=FALAS[n][0]+', sinal '+Math.round(q*100)+'%';$('dito').innerHTML=t===null?'<i>Só chiado.</i>':t.replace(/…/g,'<i>…</i>')};
-['longe','morro','neva'].forEach(i=>$(i).oninput=conta);$('outra').onclick=()=>{n=(n+1)%FALAS.length;conta()};conta();
+furos=buracos();const t=fura();$('quem').textContent=FALAS[n][0]+', sinal '+Math.round(q*100)+'%';$('dito').innerHTML=t===null?'<i>Só chiado.</i>':t.replace(/…/g,'<i>…</i>')};
+['longe','morro','neva'].forEach(i=>$(i).oninput=conta);conta();
+const som=radioSom(()=>({n,q,furos}),toca=>{$('ouvir').textContent=toca?'Parar':'Ouvir';$('ouvir').dataset.toca=toca?1:''});
+const vol=()=>{const v=+$('volume').value;$('o4').textContent=v?v+'%':'mudo';som.muda(v/100)};
+try{const g=localStorage.getItem('volume-radio');if(g!==null)$('volume').value=g}catch(e){}
+$('volume').oninput=()=>{vol();try{localStorage.setItem('volume-radio',$('volume').value)}catch(e){}};vol();
+$('ouvir').onclick=()=>$('ouvir').dataset.toca?som.cala():som.toca();
+$('outra').onclick=()=>{n=(n+1)%FALAS.length;conta();som.toca()};
+// depois da primeira escuta, soltar um controle repete a fala com o sinal novo
+['longe','morro','neva'].forEach(i=>$(i).onchange=()=>{if(som.usado()&&!$('ouvir').dataset.toca)som.toca()});
 const parado=matchMedia('(prefers-reduced-motion:reduce)').matches;let t=0,visivel=false;
 const risca=()=>{let p='';for(let x=0;x<=600;x+=4){const v=Math.sin(x*.045+t)*Math.sin(x*.011-t*.6)*30*q,c=(Math.random()-.5)*46*(1-q);p+=(x?'L':'M')+x+' '+(35+v+c).toFixed(1)}$('fio').setAttribute('d',p);t+=.12;if(visivel&&!parado)setTimeout(()=>requestAnimationFrame(risca),45)};
 risca();new IntersectionObserver(e=>{const a=visivel;visivel=e[0].isIntersecting;if(visivel&&!a)risca()}).observe($('fio').parentNode)})();

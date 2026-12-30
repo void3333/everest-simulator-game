@@ -1,6 +1,16 @@
-# O que entrou em cada versão, até a 1.4.2
+# O que entrou em cada versão, até a 1.5.0
 
 [Voltar à página do jogo](README.md). As fotos são da versão em que cada novidade entrou.
+
+## Novidades da versão 1.5.0 · A montanha fala
+
+![Pelo binóculo, a fila de lanternas de uma expedição na base da Cascata do Khumbu](fotos/v1.5.0/lanternas.webp)
+
+- **A Dawa pensa como alpinista.** Lê o seu frio, a água, a hora, o tempo e o chão, e fala do mais grave primeiro. **U** pergunta o que ela acha.
+- **Ela não sai da rota.** Você pode seguir sem ela com **Y** e reencontrá-la onde ela realmente estiver.
+- **Rádio de verdade.** Morro, distância, tempestade e frio cortam a voz, e a legenda perde as mesmas palavras.
+- **Três expedições na mesma montanha.** Sobem, esperam, viram e voltam. O rádio só conta o que aconteceu, e de noite as lanternas delas aparecem no binóculo.
+- **417 falas novas**, em seis vozes sintéticas feitas com ElevenLabs.
 
 ## Novidades da versão 1.4.2
 

@@ -4,27 +4,30 @@
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Site do jogo](https://void3333.github.io/everest-simulator-game/)** · **[Roteiro interativo até 2028](https://void3333.github.io/everest-simulator-game/roteiro.html)** · **[Baixar para Windows](https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe)** · [Versão portátil](https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows.exe) · [Mac, experimental, 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)
+**[Site do jogo](https://void3333.github.io/everest-simulator-game/)** · **[Roteiro interativo até 2028](https://void3333.github.io/everest-simulator-game/roteiro.html)** · **[Baixar para Windows](https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows-Instalador.exe)** · [Versão portátil](https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows.exe) · [Mac, experimental, 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)
 
 **English:** a true-scale, first-person climb of Everest's south route. [Read the site in English](https://void3333.github.io/everest-simulator-game/en.html) and the [interactive roadmap](https://void3333.github.io/everest-simulator-game/roadmap.html). The game is currently in Portuguese only. **It will be available in English before the final release**; the goal is March 2027.
 
 Simulador de caminhada e escalada do Everest em primeira pessoa. O relevo vem de dados reais e cada metro é um metro. Você sai da última aldeia da trilha com uma câmera presa ao capacete, e o corpo cobra a subida inteira.
 
-## Novidades da versão 1.5.0 · A montanha fala
+## Novidades da versão 1.5.1 · A câmera na neve
 
-![Pelo binóculo, a fila de lanternas de uma expedição na base da Cascata do Khumbu](fotos/v1.5.0/lanternas.webp)
+![De noite, na nevasca, alguém com lanterna de cabeça chega pela crista até uma câmera caída na neve](fotos/v1.5.1/camera.webp)
 
-- **A Dawa pensa como alpinista.** Lê o seu frio, a água, a hora, o tempo e o chão, e fala do mais grave primeiro. **U** pergunta o que ela acha.
-- **Ela não sai da rota.** Você pode seguir sem ela com **Y** e reencontrá-la onde ela realmente estiver.
-- **Rádio de verdade.** Morro, distância, tempestade e frio cortam a voz, e a legenda perde as mesmas palavras.
-- **Três expedições na mesma montanha.** Sobem, esperam, viram e voltam. O rádio só conta o que aconteceu, e de noite as lanternas delas aparecem no binóculo.
-- **417 falas novas**, em seis vozes sintéticas feitas com ElevenLabs.
+- **O menu é um lugar.** Noite, nevasca e uma câmera piscando na neve. Alguém a encontra, e o que você joga é o que está gravado nela. Sem tela de carga.
+- **Montanha refeita.** Pedra com fendas e veios, trilhas irregulares, nuvens com volume e bandeiras de neve em 29 cumes.
+- **Três partidas guardadas**, e a primeira é a que você já tinha.
+- **Bateria e cartão.** A câmera do capacete avisa em três campos, e ninguém sai sem trocar.
+- **Barraca e abrigo por dentro.** Olhe em volta e use o que você está olhando. Um desenho verde ou vermelho mostra onde cabem.
+- **As expedições do rádio estão na trilha**, encordadas, e respondem.
+- **Som próprio em cada trecho**, seis cenas novas, modo de fotografia e noites que às vezes assustam.
+- **Um final para a montanha**, com fotos, frases e histórias reais até os créditos.
 
 O que entrou antes está em [HISTORICO.md](HISTORICO.md).
 
 ## Roteiro: seis nós até a chegada
 
-Cada etapa é um nó na mesma corda. São 23 versões, mês a mês, no [roteiro interativo](https://void3333.github.io/everest-simulator-game/roteiro.html). As datas são metas.
+Cada etapa é um nó na mesma corda. São 24 versões, mês a mês, no [roteiro interativo](https://void3333.github.io/everest-simulator-game/roteiro.html). As datas são metas.
 
 | Nó | Etapa | Meta |
 |:---|:---|:---|

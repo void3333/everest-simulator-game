@@ -39,16 +39,27 @@
       <path class="regua d" stroke="#fcfaf2" stroke-width="2" d="M528 142H704"/>
     </svg></h1>
 <p>Climb the south route of Everest in first person, at true scale: 16.4 km and 3,689 m of ascent, from the last village to the summit.</p>
-<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe">Download for Windows<small>Version 1.5.0, free, in Portuguese</small></a><a class="botao fino corte" href="roadmap.html">See the road to 2028<small>Steam, co-op and 20-player servers</small></a></div>
+<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows-Instalador.exe">Download for Windows<small>Version 1.5.1, free, in Portuguese</small></a><a class="botao fino corte" href="roadmap.html">See the road to 2028<small>Steam, co-op and 20-player servers</small></a></div>
 <p class="aviso">The game is currently in Portuguese only. <b>It will be available in English before the final release.</b> The goal is full English text and subtitles in March 2027.</p>
 </section>
 
-<section id="novo">
+<section class="larga" id="novo"><img loading="lazy" src="fotos/v1.5.1/camera.webp" alt="At night, in a blizzard, someone with a headlamp comes along the ridge; in the foreground, a camera lies in the snow"><div><h2>Someone found this camera</h2><p class="abre">In version 1.5.1 the menu is a place: a ridge, a night of blizzard and a camera still blinking in the snow. Starting means watching a headlamp appear in the distance, sweep the snow and come for it. What you play is what was recorded on it.</p></div></section>
+
+<section>
+<div class="tira">
+<div><h3>You take over without waiting</h3><p>Whoever found the camera clips it to the helmet, and you are already in control. The conversation goes on while you walk.</p></div>
+<div><h3>Three saved games</h3><p>Three expeditions side by side, each on its own path. The one you already had is the first.</p></div>
+<div><h3>Night can frighten you</h3><p>Once in a while the wind dies, the fog rises and your headlamp falters. Something creaks behind you.</p></div>
+<div><h3>An ending for the mountain</h3><p>Real photos, quotes and stories of those who came before, from the summit to the credits.</p></div>
+</div>
+</section>
+
+<section id="voz">
 <div class="radio">
 <div>
 <h2>The mountain speaks</h2>
-<p class="abre">In version 1.5.0 the radio obeys the terrain. A ridge in the way cuts the conversation, a storm fills the voice with static, and the subtitle loses the same words.</p>
-<p style="margin-top:16px">Try the sliders. The math is the same as in the game, minus the cold, which drains the battery. The lines are translated here.</p>
+<p class="abre">The radio obeys the terrain. A ridge in the way cuts the conversation, a storm fills the voice with static, and the subtitle loses the same words.</p>
+<p style="margin-top:16px">Press Listen and move the sliders. The math is the same as in the game, minus the cold, which drains the battery. The voices are in Portuguese, and the lines are translated here.</p>
 </div>
 <div class="caixa corte">
 <p class="fala" aria-live="off"><span class="quem" id="quem"></span><span id="dito"></span></p>
@@ -56,7 +67,8 @@
 <label for="longe"><span>Distance</span><output id="o1"></output></label><input type="range" id="longe" min="0" max="16" step=".5" value="6">
 <label for="morro"><span>Ridge in the way</span><output id="o2"></output></label><input type="range" id="morro" min="0" max="150" step="5" value="25">
 <label for="neva"><span>Storm</span><output id="o3"></output></label><input type="range" id="neva" min="0" max="100" step="5" value="10">
-<div class="acoes" style="margin-top:22px"><button class="botao fino corte" id="outra" style="border:0;cursor:pointer">Hear another team</button></div>
+<label for="volume"><span>Sound volume</span><output id="o4"></output></label><input type="range" id="volume" min="0" max="100" step="5" value="60">
+<div class="acoes" style="margin-top:22px"><button class="botao corte" id="ouvir" style="border:0;cursor:pointer">Listen</button><button class="botao fino corte" id="outra" style="border:0;cursor:pointer">Hear another team</button></div>
 </div>
 </div>
 <div class="tira">
@@ -99,13 +111,13 @@
 <h2>Six knots to the top</h2>
 <p class="abre">Each stage is a knot on the same rope, the very knots you tie inside the game. Spin it, move down the rope and open the versions. The goals are Steam early access in October 2027 and the full release in October 2028.</p>
 <div class="palco" id="palco"></div>
-<ol class="nos" id="nos"><!-- nos --><li class="aqui"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Figure Eight</h3><time>December 2026 to February 2027. We are here.</time></div><p><b>Living on the mountain.</b> The knot that ties you in. Before inviting anyone, the mountain has to convince one person. <a href="roadmap.html#no1">See all 3 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Clove Hitch</h3><time>March to May 2027</time></div><p><b>Image and solid ground.</b> The anchor knot. The image takes its leap, the game speaks English and the store page opens. <a href="roadmap.html#no2">See all 3 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Double Fisherman's</h3><time>June to September 2027</time></div><p><b>Two on the rope.</b> The knot that joins two ropes. This is where the game finds its reason to be talked about. <a href="roadmap.html#no3">See all 4 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Prusik</h3><time>October 2027 to January 2028</time></div><p><b>The full expedition.</b> The knot that climbs the rope and grips when it is loaded. The game enters early access and starts growing with its players. <a href="roadmap.html#no4">See all 4 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Alpine Butterfly</h3><time>February to August 2028</time></div><p><b>Twenty on the mountain.</b> The mid-rope knot, the one that clips many people into one line. Solo, in pairs or in rope teams, on the same Everest. <a href="roadmap.html#no5">See all 6 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Bowline</h3><time>September to December 2028</time></div><p><b>The arrival.</b> The knot that does not slip. Everything the game promised, whole, in one place. <a href="roadmap.html#no6">See all 3 versions</a></p></li><!-- /nos --></ol>
+<ol class="nos" id="nos"><!-- nos --><li class="aqui"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Figure Eight</h3><time>December 2026 to February 2027. We are here.</time></div><p><b>Living on the mountain.</b> The knot that ties you in. Before inviting anyone, the mountain has to convince one person. <a href="roadmap.html#no1">See all 4 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Clove Hitch</h3><time>March to May 2027</time></div><p><b>Image and solid ground.</b> The anchor knot. The image takes its leap, the game speaks English and the store page opens. <a href="roadmap.html#no2">See all 3 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Double Fisherman's</h3><time>June to September 2027</time></div><p><b>Two on the rope.</b> The knot that joins two ropes. This is where the game finds its reason to be talked about. <a href="roadmap.html#no3">See all 4 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Prusik</h3><time>October 2027 to January 2028</time></div><p><b>The full expedition.</b> The knot that climbs the rope and grips when it is loaded. The game enters early access and starts growing with its players. <a href="roadmap.html#no4">See all 4 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Alpine Butterfly</h3><time>February to August 2028</time></div><p><b>Twenty on the mountain.</b> The mid-rope knot, the one that clips many people into one line. Solo, in pairs or in rope teams, on the same Everest. <a href="roadmap.html#no5">See all 6 versions</a></p></li><li class=""><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#no"/></svg><div><h3>Bowline</h3><time>September to December 2028</time></div><p><b>The arrival.</b> The knot that does not slip. Everything the game promised, whole, in one place. <a href="roadmap.html#no6">See all 3 versions</a></p></li><!-- /nos --></ol>
 <div class="acoes"><a class="botao corte" href="roadmap.html">Open the full roadmap<small>Month by month, with what is left in each version</small></a></div>
 </section>
 
 <section id="fotos">
 <h2>Taken inside the game</h2>
-<div class="fotos"><figure class="g"><img loading="lazy" src="fotos/v1.4.1/cwm.webp" alt="The Western Cwm by day"><figcaption>The Western Cwm by day</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/marcas.webp" alt="Flag and cairn on the moraine"><figcaption>Flag and cairn on the moraine</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.1/dentro.webp" alt="Inside the tent"><figcaption>Inside the tent</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/barraca-noite.webp" alt="Your tent, lit up on the snow"><figcaption>Your tent, lit up on the snow</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/colo.webp" alt="The South Col"><figcaption>The South Col</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.3.0/gelo.webp" alt="Blue ice on a slope"><figcaption>Blue ice on a slope</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/raio.webp" alt="Distant lightning on a stormy afternoon"><figcaption>Distant lightning on a stormy afternoon</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/r2/horizonte.webp" alt="Sun over the sea of clouds"><figcaption>Sun over the sea of clouds</figcaption></figure></div>
+<div class="fotos"><figure class="g"><img loading="lazy" src="fotos/v1.5.1/serra.webp" alt="New ridgelines above Gorak Shep"><figcaption>New ridgelines above Gorak Shep</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.5.1/crista.webp" alt="The ridge above Camp 3"><figcaption>The ridge above Camp 3</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/cwm.webp" alt="The Western Cwm by day"><figcaption>The Western Cwm by day</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/marcas.webp" alt="Flag and cairn on the moraine"><figcaption>Flag and cairn on the moraine</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.1/dentro.webp" alt="Inside the tent"><figcaption>Inside the tent</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/barraca-noite.webp" alt="Your tent, lit up on the snow"><figcaption>Your tent, lit up on the snow</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/v1.4.1/colo.webp" alt="The South Col"><figcaption>The South Col</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.3.0/gelo.webp" alt="Blue ice on a slope"><figcaption>Blue ice on a slope</figcaption></figure><figure class=""><img loading="lazy" src="fotos/v1.4.2/raio.webp" alt="Distant lightning on a stormy afternoon"><figcaption>Distant lightning on a stormy afternoon</figcaption></figure><figure class="g"><img loading="lazy" src="fotos/r2/horizonte.webp" alt="Sun over the sea of clouds"><figcaption>Sun over the sea of clouds</figcaption></figure></div>
 </section>
 
 <section id="jogar">
@@ -116,12 +128,13 @@
 <section class="baixar" id="baixar">
 <h2>Climb today</h2>
 <p class="abre">Free, for 64-bit Windows. The installer creates the shortcuts and keeps your saves outside the game folder.</p>
-<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows-Instalador.exe">Download the installer<small>Everest Simulator 1.5.0</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.0/Everest-1.5.0-Windows.exe">Portable version<small>One file, no install</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases">Earlier versions<small>With notes, in Portuguese</small></a></div>
+<div class="acoes"><a class="botao corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows-Instalador.exe">Download the installer<small>Everest Simulator 1.5.1</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows.exe">Portable version<small>One file, no install</small></a><a class="botao fino corte" href="https://github.com/void3333/everest-simulator-game/releases">Earlier versions<small>With notes, in Portuguese</small></a></div>
 <p class="nota">Requires a Vulkan graphics card. Measured only on an RTX 2060. The game, installer and menus are in Portuguese for now. An English version is coming before the final release.</p>
 </section>
 
 <footer><span>Everest Simulator, made with Godot 4.8. Open terrain data: Copernicus GLO-30 and OpenStreetMap.</span><span>Voices and some of the models were made with artificial intelligence. Chakra Petch and IBM Plex Sans typefaces, under the SIL Open Font License 1.1.</span><span><a href="CREDITOS.txt">Credits (Portuguese)</a> · <a href="https://github.com/void3333/everest-simulator-game">GitHub</a></span></footer>
 
+<script src="site/radio.js"></script>
 <script>
 const $=i=>document.getElementById(i);
 // barra e altímetro
@@ -141,15 +154,25 @@ mede();addEventListener('resize',mede);
 const FALAS=[['Aurora','Base, Aurora. We turned around. Everyone is in one piece, and we turned around.'],['Cardeal','Base, Cardeal. We made it to Camp 3. The face is solid ice.'],['Vento Sul','Base, Vento Sul. It is all closed in. We are going to play cards and wait.'],['Base Camp','Copy. One p.m. is your turnaround time. Promise me.'],['Aurora','Base, Aurora. Ten p.m. We are leaving the South Col.']];
 let n=0,q=1;
 const sorteio=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
-const fura=()=>{const t=FALAS[n][1];if(q<.22)return null;if(q>=.72)return t;
+const buracos=()=>{if(q<.22)return null;if(q>=.72)return [];
 const r=sorteio(91+n*37),e=(a,b)=>a+(b-a)*r(),ruim=Math.min(1,(.72-q)/.5),f=[];let u=e(.1,.3);
-while(u<.97){const d=e(.03,.05+.13*ruim);f.push([u,u+d]);u+=d+e(.12,.46-.24*ruim)}
+while(u<.97){const d=e(.03,.05+.13*ruim);f.push([u,u+d]);u+=d+e(.12,.46-.24*ruim)}return f};
+let furos=[];
+const fura=()=>{const t=FALAS[n][1],f=furos;if(!f)return null;if(!f.length)return t;
 let c=0;const s=[];for(const p of t.split(' ')){const m=(c+p.length/2)/t.length;c+=p.length+1;if(f.some(x=>m>=x[0]&&m<=x[1])){if(s[s.length-1]!=='…')s.push('…')}else s.push(p)}return s.join(' ')};
 const conta=()=>{const d=+$('longe').value,h=+$('morro').value,w=+$('neva').value/100;
 q=Math.max(h>0?.03:0,Math.exp(-h/75))/(1+(d/11)**2)*(1-.45*w);
 $('o1').textContent=d.toLocaleString('en-US')+' km';$('o2').textContent=h?h+' m above the line':'none';$('o3').textContent=Math.round(w*100)+'%';
-const t=fura();$('quem').textContent=FALAS[n][0]+', signal '+Math.round(q*100)+'%';$('dito').innerHTML=t===null?'<i>Only static.</i>':t.replace(/…/g,'<i>…</i>')};
-['longe','morro','neva'].forEach(i=>$(i).oninput=conta);$('outra').onclick=()=>{n=(n+1)%FALAS.length;conta()};conta();
+furos=buracos();const t=fura();$('quem').textContent=FALAS[n][0]+', signal '+Math.round(q*100)+'%';$('dito').innerHTML=t===null?'<i>Only static.</i>':t.replace(/…/g,'<i>…</i>')};
+['longe','morro','neva'].forEach(i=>$(i).oninput=conta);conta();
+const som=radioSom(()=>({n,q,furos}),toca=>{$('ouvir').textContent=toca?'Stop':'Listen';$('ouvir').dataset.toca=toca?1:''});
+const vol=()=>{const v=+$('volume').value;$('o4').textContent=v?v+'%':'muted';som.muda(v/100)};
+try{const g=localStorage.getItem('volume-radio');if(g!==null)$('volume').value=g}catch(e){}
+$('volume').oninput=()=>{vol();try{localStorage.setItem('volume-radio',$('volume').value)}catch(e){}};vol();
+$('ouvir').onclick=()=>$('ouvir').dataset.toca?som.cala():som.toca();
+$('outra').onclick=()=>{n=(n+1)%FALAS.length;conta();som.toca()};
+// depois da primeira escuta, soltar um controle repete a fala com o sinal novo
+['longe','morro','neva'].forEach(i=>$(i).onchange=()=>{if(som.usado()&&!$('ouvir').dataset.toca)som.toca()});
 const parado=matchMedia('(prefers-reduced-motion:reduce)').matches;let t=0,visivel=false;
 const risca=()=>{let p='';for(let x=0;x<=600;x+=4){const v=Math.sin(x*.045+t)*Math.sin(x*.011-t*.6)*30*q,c=(Math.random()-.5)*46*(1-q);p+=(x?'L':'M')+x+' '+(35+v+c).toFixed(1)}$('fio').setAttribute('d',p);t+=.12;if(visivel&&!parado)setTimeout(()=>requestAnimationFrame(risca),45)};
 risca();new IntersectionObserver(e=>{const a=visivel;visivel=e[0].isIntersecting;if(visivel&&!a)risca()}).observe($('fio').parentNode)})();

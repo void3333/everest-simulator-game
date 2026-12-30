@@ -9,7 +9,7 @@ produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defenc
 Motor Godot 4.8 · https://godotengine.org/license/
 Modelos procedurais e materiais originais do projeto Everest. Uso local.
 
-Versão 1.5.0
+Versão 1.5.1
 Everest Simulator © 2026 Void Null Studios.
 Texturas e objetos CC0: Poly Haven, Blender Studio, Smithsonian Open Access.
 Sons CC0: BigSoundBank (Joseph Sardin, DenisChardonnet) e OpenGameArt.
@@ -18,3 +18,17 @@ Vozes (abertura, Dawa, quem filma, Acampamento Base e expedições) e tema da ab
 Moto: Honda CRF 450, de Jacobdesigns, adaptada pelo OpenMCM2. Capacete: Sharpsterman. Botas: johnnokomis. CC BY 4.0, modificados.
 Símbolo do Godot: Andrea Calabró, CC BY 4.0.
 Letras: Chakra Petch, IBM Plex Sans, Barlow, Spectral e Kalam, sob a SIL Open Font License 1.1.
+
+Novos na 1.5.1, todos modificados para o jogo:
+Câmera do capacete: Umezawa, CC BY 4.0 · https://sketchfab.com/3d-models/none-3b38ac33b19d49d4b23b8125c6e1912b
+Saco de dormir: raphaFanti, CC BY 4.0 · https://sketchfab.com/3d-models/diadem-extreme-sleeping-bag-341fc70372564721b5e8ed7a780f4d16
+Tenda da equipe: Aidan Callaghan, CC BY 4.0 · https://sketchfab.com/3d-models/none-21ef4f0ad7ef4b26ae0454f61fa68753
+Caixas: lokki, CC BY 4.0 · https://sketchfab.com/3d-models/none-f38ccdcc78964c738d03eaa661f01d17
+Escada da Cascata: One80 Solar, CC BY 4.0 · https://sketchfab.com/3d-models/none-c07d50441ac84846b8a8150704309b2c
+Estacas: MOHMAX1, CC BY 4.0 · https://sketchfab.com/3d-models/none-ccaaca0f454d44c88b22308f79bf8c33
+Corda, abrigo, botas, piolet e barraca antiga: modelos do BlenderKit, licença Royalty Free.
+Perfil das cristas: swissALTI3D, © swisstopo.
+Foto da entrada: Mount Everest from Kala Patther, Goutam1962, CC BY-SA 4.0.
+Fotos do encerramento (Wikimedia Commons): A. F. R. Wollaston e SAS; Jaan Künnap, CC BY-SA 4.0; Marlis Decker, CC BY 4.0; Krish Dulal, CC BY-SA 3.0; Luca Galuzzi, CC BY-SA 2.5; AngeliSherpa e Rohit Sharma, CC BY-SA 4.0. As adaptadas seguem sob as mesmas licenças.
+Efeitos da entrada, de altitude e das conquistas, e música do encerramento: ElevenLabs.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ · CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
