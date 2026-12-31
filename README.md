@@ -4,11 +4,15 @@
 
 ![Alpinista na aresta acima das nuvens, visto em terceira pessoa](fotos/r3/visao.webp)
 
-**[Site do jogo](https://void3333.github.io/everest-simulator-game/)** · **[Roteiro interativo até 2028](https://void3333.github.io/everest-simulator-game/roteiro.html)** · **[Baixar para Windows](https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows-Instalador.exe)** · [Versão portátil](https://github.com/void3333/everest-simulator-game/releases/download/v1.5.1/Everest-1.5.1-Windows.exe) · [Mac, experimental, 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)
+**[Site do jogo](https://void3333.github.io/everest-simulator-game/)** · **[Roteiro interativo até 2028](https://void3333.github.io/everest-simulator-game/roteiro.html)** · **[Baixar para Windows](https://github.com/void3333/everest-simulator-game/releases/download/v1.5.2/Everest-1.5.2-Windows-Instalador.exe)** · [Versão portátil](https://github.com/void3333/everest-simulator-game/releases/download/v1.5.2/Everest-1.5.2-Windows.exe) · [Mac, experimental, 1.2.2](https://github.com/void3333/everest-simulator-game/releases/download/v1.2.2/Everest-1.2.2-macOS.zip)
 
 **English:** a true-scale, first-person climb of Everest's south route. [Read the site in English](https://void3333.github.io/everest-simulator-game/en.html) and the [interactive roadmap](https://void3333.github.io/everest-simulator-game/roadmap.html). The game is currently in Portuguese only. **It will be available in English before the final release**; the goal is March 2027.
 
 Simulador de caminhada e escalada do Everest em primeira pessoa. O relevo vem de dados reais e cada metro é um metro. Você sai da última aldeia da trilha com uma câmera presa ao capacete, e o corpo cobra a subida inteira.
+
+## Novidades da versão 1.5.2 · A câmera de volta aos olhos
+
+- Quem começava no Acampamento Base, no Balcony ou na aresta final saía andando e a imagem ficava parada no chão, com o próprio corpo sem cabeça à frente. Agora você vê pelos seus olhos desde o primeiro passo, em qualquer começo e em qualquer partida guardada.
 
 ## Novidades da versão 1.5.1 · A câmera na neve
 
@@ -27,7 +31,7 @@ O que entrou antes está em [HISTORICO.md](HISTORICO.md).
 
 ## Roteiro: seis nós até a chegada
 
-Cada etapa é um nó na mesma corda. São 24 versões, mês a mês, no [roteiro interativo](https://void3333.github.io/everest-simulator-game/roteiro.html). As datas são metas.
+Cada etapa é um nó na mesma corda. São 25 versões, mês a mês, no [roteiro interativo](https://void3333.github.io/everest-simulator-game/roteiro.html). As datas são metas.
 
 | Nó | Etapa | Meta |
 |:---|:---|:---|
